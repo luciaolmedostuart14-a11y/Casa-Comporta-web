@@ -1,0 +1,1453 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Casa Comporta · Bolsos de playa hechos a mano</title>
+<meta name="description" content="Bolsos de playa hechos a mano en Argentina, inspirados en Comporta.">
+<!-- Vista previa al compartir (WhatsApp, Instagram, Facebook). Al publicar con dominio propio, cambiar og:image y og:url por la dirección completa. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Casa Comporta">
+<meta property="og:title" content="Casa Comporta · Bolsos de playa">
+<meta property="og:description" content="Bolsos de playa hechos a mano en Argentina, inspirados en Comporta.">
+<meta property="og:image" content="og-imagen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="logos/monograma-chocolate.svg">
+<meta name="keywords" content="bolsos de playa, bolsos hechos a mano, bolsos Córdoba, Casa Comporta, estilo Comporta, tote de playa">
+<!-- Datos de la marca para Google -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Casa Comporta","description":"Bolsos de playa hechos a mano en Argentina, inspirados en Comporta.","telephone":"+54 9 351 397-2288","address":{"@type":"PostalAddress","addressLocality":"Córdoba","addressCountry":"AR"},"sameAs":["https://instagram.com/casacomporta_"],"priceRange":"$$"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+body{margin:0;padding:0}
+[hidden]:not([hidden=until-found i]){display:none!important}
+/* Layout: tienda editorial de una columna ancha; foto protagonista, texto con aire, líneas arena como separadores. */
+:root{
+  --cal:#F4EEE3; --arena:#E3D5BD; --suela:#A4642F; --suela-texto:#8E5424;
+  --chocolate:#3E2A20; --atlantico:#A7C4D4; --linea:#E3D5BD;
+  --chocolate-suave:#5C4335;
+  --display:'Cormorant Garamond', 'Cormorant', Garamond, 'Times New Roman', serif;
+  --texto:'Jost', 'Futura', 'Avenir Next', 'Segoe UI', sans-serif;
+  --ancho:1320px; --radio:3px;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cal);color:var(--chocolate);font-family:var(--texto);font-weight:300;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--cal)}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--suela-texto);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+.envoltura{max-width:var(--ancho);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:700px){.envoltura{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+
+.rotulo{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:var(--suela-texto);margin:0}
+.titulo{font-family:var(--display);font-weight:300;line-height:1.05;margin:0;text-wrap:balance}
+.titulo em{font-style:italic}
+.t-xl{font-size:clamp(44px,6vw,84px)}
+.t-l{font-size:clamp(36px,4.2vw,58px)}
+.t-m{font-size:clamp(30px,3.2vw,44px)}
+.bajada{font-size:17px;line-height:1.7;max-width:62ch;margin:0}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 30px;border-radius:var(--radio);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;text-decoration:none;cursor:pointer;border:1px solid var(--chocolate);transition:background .2s,color .2s}
+.boton-lleno{background:var(--chocolate);color:var(--cal)}
+.boton-lleno:hover{background:var(--chocolate-suave)}
+.boton-linea{background:transparent;color:var(--chocolate)}
+.boton-linea:hover{background:var(--chocolate);color:var(--cal)}
+.boton[disabled]{opacity:.45;cursor:not-allowed}
+.boton-ancho{width:100%}
+
+/* Anuncio + header */
+.anuncio{background:var(--chocolate);color:var(--cal);text-align:center;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400}
+.anuncio .envoltura{padding-block:10px}
+.cabecera{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--cal);border-bottom:1px solid var(--linea)}
+.cabecera .envoltura{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;padding-block:16px}
+.nav{display:flex;gap:32px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.nav a{text-decoration:none;padding:12px 0}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--suela-texto)}
+.logo{display:block;line-height:0;padding:8px 0}
+.logo img{height:19px;width:auto}
+.acciones{display:flex;justify-content:flex-end;align-items:center}
+.icono-btn{background:none;border:0;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;position:relative;color:var(--chocolate);text-decoration:none}
+.contador{position:absolute;top:6px;right:4px;background:var(--chocolate);color:var(--cal);font-size:10px;min-width:16px;height:16px;border-radius:8px;display:flex;align-items:center;justify-content:center;padding:0 4px;line-height:1;font-variant-numeric:tabular-nums}
+.contador[data-vacio="1"]{display:none}
+.solo-movil{display:none}
+@media (max-width:780px){.nav{display:none}.solo-movil{display:inline-flex}.logo img{height:15px}}
+
+/* Menú móvil */
+.menu-movil{position:fixed;inset:0;z-index:80;background:var(--cal);padding-top:calc(env(safe-area-inset-top,0px) + 16px);display:flex;flex-direction:column}
+.menu-movil nav{display:flex;flex-direction:column;gap:6px;padding-block:32px}
+.menu-movil nav a{font-family:var(--display);font-size:40px;font-weight:300;text-decoration:none;padding:4px 0}
+
+/* Hero */
+/* Portada con video */
+.portada{position:relative;min-height:clamp(560px,82vh,860px);display:flex;align-items:flex-end;overflow:hidden;background:#2C201A;color:var(--cal);isolation:isolate}
+.portada-medio{position:absolute;inset:-6% 0 0;z-index:-2;will-change:transform}
+.portada-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.portada-video[data-on="1"]{opacity:1}
+.portada-velo{position:absolute;inset:0;z-index:-1;background:linear-gradient(to right,rgba(44,32,26,.45) 0%,rgba(44,32,26,0) 60%),linear-gradient(to top,rgba(44,32,26,.72) 0%,rgba(44,32,26,.35) 45%,rgba(44,32,26,.08) 75%)}
+.portada-contenido{width:100%;max-width:var(--ancho);margin:0 auto;display:flex;flex-direction:column;gap:22px;padding-block:clamp(48px,7vw,96px) clamp(72px,9vw,112px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:700px){.portada-contenido{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+.portada .rotulo{color:var(--arena)}
+.portada .titulo{max-width:14ch;text-shadow:0 2px 24px rgba(44,32,26,.25)}
+.portada .bajada{max-width:44ch;color:var(--cal)}
+.portada .portada-bajada{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);line-height:1.3;max-width:30ch;color:var(--cal);text-shadow:0 1px 14px rgba(44,32,26,.45)}
+.boton-cal{background:var(--cal);color:var(--chocolate);border-color:var(--cal)}
+.boton-cal:hover{background:var(--arena);border-color:var(--arena)}
+.boton-linea-cal{background:transparent;color:var(--cal);border-color:var(--cal)}
+.boton-linea-cal:hover{background:var(--cal);color:var(--chocolate)}
+.portada-control{position:absolute;right:max(16px,env(safe-area-inset-right,0px));bottom:20px;display:flex;align-items:center;gap:4px}
+@media (min-width:700px){.portada-control{right:max(32px,env(safe-area-inset-right,0px));bottom:28px}}
+.portada-punto,.portada-pausa{background:none;border:0;color:var(--cal);font-size:11px;letter-spacing:.2em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;cursor:pointer;opacity:.7}
+.portada-punto[aria-pressed="true"],.portada-punto:hover,.portada-pausa:hover{opacity:1}
+.portada-punto span{width:22px;height:1px;background:currentColor;transition:width .3s}
+.portada-punto[aria-pressed="true"] span{width:40px}
+@media (max-width:700px){.portada-punto{font-size:0;gap:0;padding:0 6px}.portada-control{left:50%;right:auto;transform:translateX(-50%)}.pie-abajo{padding-bottom:84px}}
+.hero{background:var(--arena);display:flex;flex-wrap:wrap}
+.hero-texto{flex:1 1 440px;display:flex;flex-direction:column;justify-content:center;gap:26px;padding-block:clamp(56px,8vw,120px);padding-left:max(16px,env(safe-area-inset-left,0px),calc((100vw - var(--ancho))/2 + 32px));padding-right:max(16px,env(safe-area-inset-right,0px),5vw)}
+.hero-foto{flex:1 1 480px;min-height:min(78vw,640px);position:relative;overflow:hidden}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+/* Postal de Comporta: ventana en arco (como el monograma) con el sol bajando sobre el mar */
+.hero-postal{flex:1 1 420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding-block:clamp(40px,6vw,96px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.arco{width:min(100%,400px);padding:14px;border:1px solid var(--chocolate);border-radius:50% 50% 0 0 / 34% 34% 0 0}
+.ventana{position:relative;aspect-ratio:3/4;max-width:100%;overflow:hidden;background:var(--cal);border-radius:50% 50% 0 0 / 37.5% 37.5% 0 0}
+.sol{position:absolute;left:50%;top:46%;width:34%;aspect-ratio:1;border-radius:50%;background:var(--suela);transform:translate(-50%,0);animation:sol 3.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sol{from{transform:translate(-50%,-38%)}to{transform:translate(-50%,0)}}
+.mar{position:absolute;left:0;right:0;bottom:0;height:44%;background:repeating-linear-gradient(180deg,var(--atlantico) 0 13px,#BCD3DF 13px 15px)}
+.orilla{position:absolute;left:-10%;right:-10%;bottom:-6%;height:22%;background:#D9C6A4;border-radius:50% 50% 0 0 / 60% 60% 0 0}
+.pie-postal{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.pie-postal b{font-family:var(--display);font-style:italic;font-weight:400;font-size:22px}
+.pie-postal span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+@media (max-width:700px){.arco{width:min(80%,300px)}.hero-texto{padding-bottom:8px}.hero-postal{padding-top:24px}}
+
+.seccion{padding-block:clamp(72px,9vw,128px)}
+.seccion-cabeza{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:clamp(36px,5vw,56px)}
+.seccion-cabeza > div{display:flex;flex-direction:column;gap:14px}
+
+/* Tarjetas de producto */
+.grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:44px 28px}
+@media (min-width:900px){.grilla{grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 22px}}
+@media (min-width:560px) and (max-width:899px){.grilla{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tarjeta{text-decoration:none;display:flex;flex-direction:column;gap:14px}
+.tarjeta-foto{aspect-ratio:4/5;max-width:100%;overflow:hidden;background:var(--arena)}
+.tarjeta-foto img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.tarjeta:hover .tarjeta-foto img{transform:scale(1.035)}
+.tarjeta-fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.tarjeta-nombre{font-family:var(--display);font-size:34px;font-weight:400;line-height:1}
+.precio{font-size:15px;font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tarjeta-modelo{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;margin-top:-4px}
+.puntos{display:flex;align-items:center;gap:7px;font-size:13px}
+.punto{width:13px;height:13px;border-radius:50%;border:1px solid rgba(62,42,32,.3)}
+
+.frase{border-block:1px solid var(--linea);text-align:center}
+.frase p{font-family:var(--display);font-weight:300;font-size:clamp(36px,4.2vw,58px);line-height:1.05;margin:0 auto;max-width:18ch;text-wrap:balance}
+
+.dos-col{display:flex;flex-wrap:wrap;gap:clamp(40px,6vw,96px);align-items:center}
+.dos-col > *{flex:1 1 400px;min-width:0}
+.texto-col{display:flex;flex-direction:column;gap:22px}
+.fotos-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fotos-par img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.fotos-par img:last-child{margin-top:64px}
+.valores{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:24px;padding-top:28px;margin-top:10px;border-top:1px solid var(--linea)}
+.valores div{display:flex;flex-direction:column;gap:4px}
+.valores strong{font-family:var(--display);font-weight:400;font-size:24px}
+.valores span{font-size:14px;line-height:1.55}
+
+.banda-arena{background:var(--arena)}
+.estilo{border-top:1px solid var(--linea)}
+.estilo-cabeza{display:flex;flex-direction:column;gap:18px;max-width:760px;margin-bottom:clamp(40px,5vw,64px)}
+.estilo-grilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(24px,4vw,56px)}
+.estilo-grilla article{display:flex;flex-direction:column;gap:12px;padding-top:22px;border-top:1px solid var(--chocolate)}
+.estilo-num{font-family:var(--display);font-size:28px;font-weight:400;line-height:1.1}
+.estilo-grilla p{margin:0;font-size:15px;line-height:1.7}
+/* Paneles interactivos del estilo Comporta */
+.paneles{display:flex;gap:12px;min-height:420px}
+.panel-e{flex:1 1 0;min-width:0;text-align:left;border:0;border-radius:var(--radio);background:var(--fondo);color:var(--tinta);padding:28px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;cursor:pointer;transition:flex-grow .7s cubic-bezier(.2,.7,.2,1);overflow:hidden;position:relative;font:inherit}
+.panel-e.abierto{flex-grow:2.6;cursor:default}
+.panel-dibujo{position:absolute;top:26px;left:26px;opacity:.85;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.panel-e.abierto .panel-dibujo{transform:scale(1.25);transform-origin:top left}
+.panel-titulo{font-family:var(--display);font-weight:400;font-size:clamp(26px,2.5vw,36px);line-height:1.05;text-wrap:balance}
+.panel-texto{font-size:15px;line-height:1.6;max-width:38ch;max-height:0;opacity:0;overflow:hidden;transition:opacity .5s .15s,max-height .6s}
+.panel-e.abierto .panel-texto{max-height:200px;opacity:1}
+.panel-mas{position:absolute;top:22px;right:22px;width:36px;height:36px;border:1px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:300;transition:transform .4s}
+.panel-e.abierto .panel-mas{transform:rotate(45deg);opacity:.5}
+@media (max-width:760px){.paneles{flex-direction:column;min-height:0}.panel-e{min-height:96px;padding:22px 72px 22px 22px}.panel-e.abierto{min-height:300px}.panel-dibujo{display:none}.panel-e.abierto .panel-dibujo{display:block;transform:none}}
+
+/* Nuestra historia: capítulos */
+.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:6px}
+.cap{background:none;border:0;padding:10px 0 4px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:10px;color:var(--chocolate);min-height:44px}
+.cap-barra{display:block;height:2px;background:var(--linea);overflow:hidden}
+.cap-barra i{display:block;height:100%;width:0;background:var(--chocolate)}
+.cap[data-hecho="true"] .cap-barra i{width:100%}
+.cap[aria-selected="true"] .cap-barra i{animation:llenar 8s linear forwards}
+@keyframes llenar{from{width:0}to{width:100%}}
+.historia:hover .cap-barra i,.js-revelar .historia:not(.visto) .cap-barra i{animation-play-state:paused}
+.fotos-par img{transition:opacity .32s ease}
+.fotos-par img.cambiando{opacity:0}
+.cap-nombre{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;opacity:.55;transition:opacity .3s}
+.cap[aria-selected="true"] .cap-nombre{opacity:1;font-weight:500}
+.cap-textos{min-height:150px}
+.cap-texto{margin:0;font-size:clamp(18px,1.6vw,21px);line-height:1.65;max-width:40ch;animation:aparecer .7s ease}
+@keyframes aparecer{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.cap[aria-selected="true"] .cap-barra i{width:100%}}
+@media (max-width:520px){.cap-nombre{font-size:10px;letter-spacing:.12em}}
+
+/* Cinta que se mueve */
+.cinta{background:var(--chocolate);color:var(--cal);overflow:hidden;padding-block:7px}
+.cinta-pista{display:flex;width:max-content;animation:cinta 45s linear infinite}
+.cinta span{font-family:var(--display);font-weight:300;font-size:12px;text-transform:uppercase;letter-spacing:.32em;white-space:nowrap;display:inline-flex;align-items:center;gap:40px;padding-right:40px}
+.cinta span::after{content:"";width:3px;height:3px;border-radius:50%;background:var(--arena);opacity:.7}
+@keyframes cinta{to{transform:translateX(-50%)}}
+
+/* Preventa */
+.sello-preventa{position:absolute;top:14px;left:14px;background:var(--cal);color:var(--chocolate);font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;padding:7px 12px;border-radius:var(--radio)}
+.aviso-preventa{display:flex;gap:12px;align-items:flex-start;margin:0;padding:14px 16px;border:1px solid var(--chocolate);border-radius:var(--radio);font-size:14px;line-height:1.55}
+.aviso-preventa svg{flex:0 0 auto;margin-top:1px}
+.aviso-preventa b{font-weight:500}
+
+/* Tarjetas: segunda foto al pasar el mouse */
+.tarjeta-foto{position:relative}
+.foto-2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.tarjeta:hover .foto-2{opacity:1}
+.tarjeta-ver{position:absolute;left:16px;bottom:16px;background:var(--cal);color:var(--chocolate);font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:10px 16px;border-radius:var(--radio);opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.tarjeta:hover .tarjeta-ver,.tarjeta:focus-visible .tarjeta-ver{opacity:1;transform:none}
+.galeria-ig{overflow:hidden}
+.galeria-ig img{transition:transform .8s ease,filter .8s ease}
+.galeria-ig img:hover{transform:scale(1.04)}
+
+/* Aparición suave al hacer scroll */
+.js-revelar [data-revelar]{transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity 1s ease}
+.js-revelar [data-revelar]:not(.visto){transform:translateY(36px);opacity:.25}
+
+.materiales{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.materiales li{border:1px solid var(--chocolate);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.estilo-cierre{margin:clamp(40px,5vw,64px) 0 0;font-family:var(--display);font-style:italic;font-size:clamp(22px,2.4vw,30px);max-width:36ch}
+.detalles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:460px}
+.detalles figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.detalles img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.detalles figcaption{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400}
+
+.galeria-ig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.galeria-ig img{width:100%;aspect-ratio:1;object-fit:cover}
+
+.beneficios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px;padding-block:48px}
+.beneficio{display:flex;gap:16px;align-items:flex-start}
+.beneficio svg{flex:0 0 auto}
+.beneficio div{display:flex;flex-direction:column;gap:3px}
+.beneficio b{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.beneficio span{font-size:14px}
+
+/* Footer */
+.pie{background:var(--chocolate);color:var(--cal)}
+.pie .envoltura{padding-block:72px 36px;display:flex;flex-direction:column;gap:52px}
+.pie-arriba{display:flex;flex-wrap:wrap;justify-content:space-between;gap:44px}
+.pie-marca{flex:1 1 260px;max-width:360px;display:flex;flex-direction:column;gap:18px}
+.pie-marca img{height:17px;width:auto;align-self:flex-start}
+.pie-marca p{margin:0;font-size:14px;color:var(--arena)}
+.pie-cols{flex:2 1 460px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:28px}
+.pie-cols div{display:flex;flex-direction:column;gap:10px;font-size:14px}
+.pie-cols span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--arena)}
+.pie-cols a{text-decoration:none;color:var(--cal)}
+.pie-cols a:hover{text-decoration:underline;text-underline-offset:4px}
+.pie-legal{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.pie-abajo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:22px;border-top:1px solid rgba(227,213,189,.25);font-size:12px;color:var(--arena);letter-spacing:.06em}
+
+/* Producto */
+.migas{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding-top:26px}
+.migas a{text-decoration:none}
+.ficha-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:22px}
+.ficha-nav a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:400}
+.volver{border:1px solid var(--chocolate);border-radius:var(--radio);padding:0 18px 0 12px}
+.volver:hover{background:var(--chocolate);color:var(--cal)}
+.entre-bolsos{display:flex;align-items:center;gap:14px}
+.ficha{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,80px);padding-block:30px clamp(72px,9vw,120px)}
+.ficha-galeria{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.ficha-principal{aspect-ratio:4/5;max-width:100%;background:var(--arena);overflow:hidden}
+.ficha-principal{position:relative;cursor:zoom-in}
+.ficha-principal[hidden]{display:none}
+.puntos-fotos{display:none;justify-content:center;gap:8px;margin-top:12px}
+.puntos-fotos span{width:7px;height:7px;border-radius:50%;background:var(--linea)}
+.puntos-fotos span.activo{background:var(--chocolate)}
+@media (max-width:700px){.puntos-fotos{display:flex}}
+.proximamente{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(90deg,#EFE6D6 0 26px,#DCCBB7 26px 52px);cursor:default}
+.proximamente span{padding:14px 22px;background:rgba(244,238,227,.94);color:var(--chocolate);font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+.ficha-principal .proximamente{inset:0}
+.item-prox{width:84px;height:104px;flex:0 0 auto;background:repeating-linear-gradient(90deg,#EFE6D6 0 8px,#DCCBB7 8px 16px)}
+.ficha-principal img{width:100%;height:100%;object-fit:contain;background:var(--arena)}
+.ampliar{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;padding:9px 14px;border:0;border-radius:999px;background:rgba(244,238,227,.92);color:var(--chocolate);font:400 12px/1 var(--texto,'Jost',sans-serif);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.visor{position:fixed;inset:0;z-index:300;background:#241812;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.visor img{max-width:100vw;max-height:100vh;max-height:100dvh;object-fit:contain;will-change:transform;cursor:zoom-in;-webkit-user-drag:none}
+.visor.con-zoom img{cursor:grab}
+.visor-btn{position:absolute;z-index:2;width:48px;height:48px;border:0;border-radius:50%;background:rgba(244,238,227,.14);color:#F4EEE3;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.visor-btn:hover{background:rgba(244,238,227,.26)}
+.visor-cerrar{top:max(16px,env(safe-area-inset-top));right:16px}
+.visor-ant{left:16px;top:50%;transform:translateY(-50%)}
+.visor-sig{right:16px;top:50%;transform:translateY(-50%)}
+.visor-pie{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:rgba(244,238,227,.75);font-size:13px;letter-spacing:.08em;pointer-events:none}
+.miniaturas{display:flex;flex-wrap:wrap;gap:10px}
+.miniatura{width:78px;height:96px;padding:0;border:1px solid var(--linea);background:var(--arena);cursor:pointer;overflow:hidden;border-radius:2px}
+.miniatura img{width:100%;height:100%;object-fit:cover}
+.miniatura[aria-current="true"]{outline:1px solid var(--chocolate);outline-offset:3px}
+.ficha-info{flex:1 1 380px;min-width:0;max-width:520px;display:flex;flex-direction:column;gap:24px}
+.ficha-precios{display:flex;flex-direction:column;gap:4px;padding-bottom:22px;border-bottom:1px solid var(--linea);font-variant-numeric:tabular-nums}
+.ficha-precios .grande{font-size:26px;font-weight:400}
+.ficha-precios span{font-size:14px}
+.etiqueta-campo{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.muestras{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.muestra{width:44px;height:44px;border-radius:50%;border:3px solid var(--cal);outline:1px solid rgba(62,42,32,.3);cursor:pointer;padding:0}
+.muestra[aria-pressed="true"]{outline:1.5px solid var(--chocolate)}
+.compra{display:flex;flex-wrap:wrap;gap:12px}
+.compra .boton-lleno{flex:1 1 220px}
+.cantidad{display:inline-flex;align-items:center;border:1px solid var(--chocolate);border-radius:var(--radio);min-height:50px}
+.cantidad button{background:none;border:0;width:44px;height:48px;font-size:19px;cursor:pointer}
+.cantidad output{min-width:26px;text-align:center;font-weight:400;font-variant-numeric:tabular-nums}
+.acordeon{border-top:1px solid var(--linea)}
+.acordeon details{border-bottom:1px solid var(--linea)}
+.acordeon summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:56px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.acordeon summary::-webkit-details-marker{display:none}
+.acordeon summary::after{content:"+";font-size:18px;font-weight:300}
+.acordeon details[open] summary::after{content:"−"}
+.acordeon .cuerpo{padding-bottom:20px;font-size:15px;line-height:1.75}
+.aviso-ok{font-size:14px;color:var(--suela-texto);font-weight:400;min-height:22px;margin:-10px 0 0}
+
+/* Carrito (panel) */
+.velo{position:fixed;inset:0;background:rgba(62,42,32,.35);z-index:90}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--cal);z-index:91;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-right:env(safe-area-inset-right,0px);box-shadow:-20px 0 60px rgba(62,42,32,.12);animation:entrar .3s ease}
+@keyframes entrar{from{transform:translateX(30px);opacity:.6}to{transform:none;opacity:1}}
+.panel-cabeza{display:flex;justify-content:space-between;align-items:center;padding:16px 16px 16px 24px;border-bottom:1px solid var(--linea)}
+.panel-cuerpo{flex:1;overflow-y:auto;padding:8px 24px}
+.panel-pie{border-top:1px solid var(--linea);padding:20px 24px;display:flex;flex-direction:column;gap:12px}
+.item{display:flex;gap:16px;padding-block:18px;border-bottom:1px solid var(--linea)}
+.item img{width:84px;height:104px;object-fit:cover;flex:0 0 auto;background:var(--arena)}
+.item-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.item-fila{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.item-nombre{font-family:var(--display);font-size:25px;line-height:1}
+.item-color{font-size:13px}
+.item-acciones{display:flex;align-items:center;gap:14px;margin-top:6px}
+.item-acciones .cantidad{min-height:40px}
+.item-acciones .cantidad button{height:38px;width:38px}
+.quitar{background:none;border:0;padding:10px 0;font-size:13px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.fila-total{display:flex;justify-content:space-between;align-items:baseline;font-variant-numeric:tabular-nums}
+.fila-total .t{font-family:var(--display);font-size:26px}
+.nota{font-size:13px;margin:0}
+.vacio{padding-block:48px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.vacio p{font-family:var(--display);font-style:italic;font-size:26px;margin:0}
+
+/* Finalizar */
+.checkout{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px);align-items:flex-start;padding-block:clamp(40px,6vw,72px) clamp(72px,9vw,120px)}
+.checkout form{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:34px}
+.resumen{flex:1 1 340px;min-width:0;background:var(--arena);padding:28px;border-radius:var(--radio);display:flex;flex-direction:column;gap:14px}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+legend{font-family:var(--display);font-size:28px;font-weight:400;padding:0;margin-bottom:6px}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:400}
+.campo input,.campo textarea,.campo select{min-height:48px;padding:10px 14px;border:1px solid rgba(62,42,32,.45);background:#FBF8F2;color:var(--chocolate);border-radius:var(--radio);font:inherit;font-size:16px}
+.campo textarea{min-height:90px;resize:vertical}
+.campo input:focus,.campo textarea:focus{border-color:var(--chocolate);outline:none;box-shadow:0 0 0 1px var(--chocolate)}
+.opciones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.opcion{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1px solid rgba(62,42,32,.3);border-radius:var(--radio);cursor:pointer;background:#FBF8F2}
+.opcion:has(input:checked){border-color:var(--chocolate);box-shadow:0 0 0 1px var(--chocolate)}
+.opcion input{accent-color:var(--chocolate);margin-top:4px;width:18px;height:18px}
+.opcion b{display:block;font-weight:400}
+.opcion small{font-size:13px}
+.error{color:#9B2C1F;font-size:14px;margin:0;font-weight:400}
+.resumen .item{padding-block:12px}
+.resumen .item img{width:60px;height:74px}
+.resumen .item-nombre{font-size:21px}
+
+.confirmacion{padding-block:clamp(56px,8vw,112px);max-width:720px;display:flex;flex-direction:column;gap:22px}
+.texto-pedido{white-space:pre-wrap;background:var(--arena);padding:20px;border-radius:var(--radio);font-size:14px;line-height:1.6;margin:0;overflow-x:auto;font-family:var(--texto)}
+
+/* Ayuda */
+.ayuda{display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,96px);padding-block:clamp(48px,7vw,96px) clamp(72px,9vw,120px)}
+.ayuda > div:first-child{flex:1 1 280px;display:flex;flex-direction:column;gap:18px}
+.ayuda .acordeon{flex:2 1 520px;min-width:0}
+.tabla-medidas{overflow-x:auto}
+.tabla-medidas table{border-collapse:collapse;width:100%;min-width:420px;font-size:14px;font-variant-numeric:tabular-nums}
+.tabla-medidas th,.tabla-medidas td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--linea)}
+.tabla-medidas th{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+
+/* WhatsApp flotante, envío y regalo */
+.wa-flotante{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;width:58px;height:58px;border-radius:50%;background:#25D366;color:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.22);text-decoration:none;transition:transform .2s}
+.wa-flotante:hover{transform:scale(1.06);color:#FFFFFF}
+.calc-envio{display:flex;flex-direction:column;gap:8px}
+.calc-envio label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:400}
+.calc-envio select{min-height:46px;padding:0 12px;border:1px solid rgba(62,42,32,.45);background:#FBF8F2;color:var(--chocolate);border-radius:var(--radio);font:inherit;font-size:16px;max-width:100%}
+.check{display:flex;gap:12px;align-items:center;cursor:pointer;font-size:16px;min-height:44px}
+.check input{width:20px;height:20px;accent-color:var(--chocolate);flex:0 0 auto}
+
+/* ===== Calidez, colores de los bolsos y detalles ===== */
+:root{--grano:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.24 0 0 0 0 0.16 0 0 0 0 0.12 0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+body{background:var(--cal) var(--grano)}
+.banda-arena,.panel-e,.resumen{background-image:var(--grano)}
+.banda-arena{background-color:var(--arena)}
+/* Rótulos con una línea fina adelante */
+.rotulo::before{content:"";display:inline-block;width:26px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.7}
+.portada .rotulo::before{background:var(--arena)}
+/* Frase sobre suela, con el arco del monograma */
+.frase{background:var(--suela) var(--grano);color:var(--cal);border:0}
+.frase .envoltura{display:flex;flex-direction:column;align-items:center;gap:22px}
+.frase-arco{color:var(--cal)}
+.frase-mono{height:72px;width:auto}
+.portada-mono{position:absolute;top:clamp(28px,5vw,56px);left:50%;transform:translateX(-50%);height:clamp(64px,7vw,92px);width:auto;z-index:1}
+.pie-marca .pie-mono{height:64px;width:auto;margin-bottom:6px}
+/* Cada bolso con su color */
+.tarjeta-foto{background:#DCCBB7;padding:6px}
+.precio-transf{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:-8px;font-size:14px;font-variant-numeric:tabular-nums}
+.precio-transf b{font-weight:500;font-size:15px}
+.pildora{background:var(--chocolate);color:var(--cal);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border-radius:999px;font-weight:400}
+.grilla-frase{grid-column:1/-1;display:flex;justify-content:center;text-align:center;padding:36px 4px 8px}
+.grilla-frase p{margin:0;font-family:var(--display);font-weight:300;font-size:clamp(26px,2.8vw,40px);line-height:1.25}
+@media (max-width:700px){.grilla-frase br{display:none}.grilla-frase p{text-wrap:balance}}
+.tarjeta-foto img{border-radius:2px}
+.foto-2{inset:6px;width:calc(100% - 12px);height:calc(100% - 12px)}
+.sello-preventa{top:18px;left:18px}
+.tarjeta-ver{left:18px;bottom:18px}
+.tarjeta .tarjeta-modelo{color:var(--acento,var(--chocolate))}
+.tarjeta:hover .tarjeta-nombre{color:var(--acento,var(--chocolate))}
+.tarjeta-nombre{transition:color .3s}
+.ficha-principal{aspect-ratio:auto;width:fit-content;max-width:100%;margin-inline:auto;background:none;padding:0}
+.ficha-principal img{display:block;width:auto;height:auto;max-width:100%;max-height:min(80vh,900px);object-fit:contain;background:none}
+.ficha-principal.ficha-prox{aspect-ratio:4/5;width:100%}
+.ficha .miniatura{background:#DCCBB7}
+.ficha .rotulo{color:var(--acento,var(--suela-texto))}
+/* Arcos como marco de fotos */
+.fotos-par img:first-child{border-radius:50% 50% 2px 2px / 37.5% 37.5% 2px 2px}
+.en-arco{border-radius:50% 50% 2px 2px / 33.4% 33.4% 2px 2px}
+/* Números de los capítulos */
+.cap-num{display:block;font-family:var(--display);font-size:32px;letter-spacing:0;line-height:1;margin-bottom:6px;text-transform:none;font-weight:300}
+/* Íconos de beneficios en suela */
+.beneficio svg{color:var(--chocolate)}
+
+.visual-oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<div class="anuncio"><div class="envoltura" id="anuncio"></div></div>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <div style="display:flex;align-items:center">
+      <button class="icono-btn solo-movil" id="abrir-menu" aria-label="Abrir menú" style="margin-left:-12px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <nav class="nav" aria-label="Principal">
+        <a href="#coleccion">Colección</a>
+        <a href="#nosotros">Nosotras</a>
+        <a href="#ayuda">Ayuda</a>
+      </nav>
+    </div>
+    <a class="logo" href="#inicio" aria-label="Casa Comporta, inicio"><img src="logos/casa-comporta-logo-chocolate.svg" alt="Casa Comporta"></a>
+    <div class="acciones">
+      <button class="icono-btn" id="abrir-carrito" aria-label="Abrir carrito">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="contador" id="contador" data-vacio="1">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="vista" tabindex="-1"></main>
+
+<footer class="pie" id="contacto">
+  <div class="envoltura">
+    <div class="pie-arriba">
+      <div class="pie-marca">
+        <img class="pie-mono" src="logos/monograma-arena.svg" alt="" aria-hidden="true">
+        <img src="logos/casa-comporta-logo-cal.svg" alt="Casa Comporta">
+        <p>Bolsos hechos a mano en Argentina, inspirados en la costa portuguesa donde el lujo se vive descalzo.</p>
+      </div>
+      <div class="pie-cols">
+        <div><span>Tienda</span><a href="#coleccion">Colección</a><a href="#bolso-cala">Cala</a><a href="#bolso-riva">Riva</a><a href="#bolso-capri-lino">Capri Lino</a><a href="#bolso-capri-nacar">Capri Nácar</a></div>
+        <div><span>Ayuda</span><a href="#ayuda">Envíos y pagos</a><a href="#ayuda">Guía de medidas</a><a href="#ayuda">Cuidado del bolso</a></div>
+        <div id="pie-contacto"><span>Contacto</span></div>
+      </div>
+    </div>
+    <div class="pie-abajo"><span>© <span id="anio"></span> Casa Comporta</span><span>Hecho a mano en Argentina · <a class="pie-legal" href="#arrepentimiento">Botón de arrepentimiento</a></span></div>
+  </div>
+</footer>
+
+<a class="wa-flotante" id="wa-flotante" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 20l1.3-3.9A8 8 0 1 1 8.2 19.4z"/><path fill="currentColor" d="M9.1 7.6c.3 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.2 2.2.3.2.4.1.6 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.3.6-.1.9-.9 1.6-1.8 1.7-1.2.1-2.9-.5-4.5-2.1-1.4-1.4-2.1-2.9-2.1-4 0-.9.6-1.8 1.4-2.1z"/></svg>
+</a>
+
+<div id="capas"></div>
+
+<script>
+/* =====================================================================
+   DATOS DE LA TIENDA — todo lo que se edita está acá.
+   Precio: número sin puntos (ej. 45000). Si queda en null, se muestra
+   "Precio a confirmar" y el pedido sale igual por WhatsApp.
+   ===================================================================== */
+const CONFIG = {
+  whatsapp: "5493513972288",    // número con código de país, sin + ni espacios
+  instagram: "casacomporta_",   // usuario sin @
+  email: "",                    // ej: "hola@casacomporta.com.ar"
+  descuentoTransferencia: 0,    // % de descuento con transferencia. En 0 no se muestra ningún descuento en la web
+  anuncio: "Preventa · Encargá el tuyo para este verano · Envíos a todo el país",
+  // Preventa: con activa en true se muestra en las tarjetas, la ficha, el carrito y el pedido. Para cortarla, poner false.
+  preventa: { activa: true, entrega: "" },
+  // Medición (se completan al publicar). Ej.: "G-ABC123XYZ" y "1234567890".
+  googleAnalytics: "",
+  metaPixel: "",
+  envios: "En Córdoba Capital y alrededores acordamos la entrega con vos por WhatsApp. Al resto de Córdoba y del país enviamos por correo, a cargo de quien compra.",
+  alias: "casa.comporta2027",   // alias para transferencias
+  titular: "Agustina Beviglia", // nombre del titular de la cuenta
+  // Costo de envío por zona, en pesos (ej. 6500). null = "te lo confirmamos por WhatsApp". 0 = gratis.
+  costoEnvio: { capital: null, cordoba: null, centro: null, norte: null, patagonia: null },
+  envioGratisDesde: null,       // ej. 150000 para envío gratis desde ese monto; null = no hay
+  regalo: "¿Es un regalo? Marcalo al finalizar la compra y lo preparamos listo para regalar, con una tarjeta con tu dedicatoria.",
+  retiro: "O retiralo sin cargo en Intercountry o Villa Allende, coordinando día y horario.",
+  cambios: "Si tu bolso no es lo que esperabas, podés cambiarlo dentro de los 10 días desde que lo recibís. Tiene que estar sin uso, con su etiqueta y en su bolsa de tela. Lo podés cambiar por otro modelo o versión, según lo que tengamos disponible; si el que elegís sale más, pagás la diferencia. Escribinos por WhatsApp y coordinamos la entrega. Los envíos del cambio corren por tu cuenta.",
+  fallas: "Si tu bolso tiene una falla de fabricación, escribinos y lo resolvemos sin costo, envío incluido.",
+  arrepentimiento: "Si compraste online y te arrepentiste, tenés 10 días corridos desde que recibiste el bolso para cancelar la compra, sin dar explicaciones. Te devolvemos el dinero y el envío de la devolución corre por nuestra cuenta. El bolso tiene que volver sin uso y con su etiqueta.",
+  pagos: "Transferencia o efectivo. El efectivo es para retiros; en Córdoba Capital lo acordamos por WhatsApp, y los envíos por correo se pagan por transferencia. Cuando nos llega tu pedido por WhatsApp, te confirmamos todo y te pasamos los datos."
+};
+
+const PRODUCTOS = [
+  {
+    id: "cala", nombre: "Cala", lema: "Rústico. Natural. Único.",
+    precio: 76900,
+    tono: "#E9D6C1", acento: "#8A5532",   // colores suaves de cada bolso para la web
+    descripcion: "Cala está hecho en tela de tapicería color almendra, con una textura que se nota al tacto. Tiene la base blanda y las esquinas redondeadas, así que se acomoda a lo que lleves adentro. Sirve para la playa, el río o el día a día en la ciudad.",
+    medidas: "55 × 45 cm",
+    tela: "tapicería color almendra",
+    detalles: "",
+    colores: [
+      { nombre: "Almendra", corto: "Almendra", muestra: "#C49A72", fotos: ["img/cala-v2-1.jpg", "img/cala-v2-3.jpg", "img/cala-v2-4.jpg", "img/cala-v2-5.jpg"] }
+    ]
+  },
+  {
+    id: "riva", nombre: "Riva", lema: "Color. Sol. Mar.",
+    precio: 64900,
+    tono: "#F2D8D2", acento: "#B4416E",
+    descripcion: "Riva es el más grande de la colección, con lugar para la toalla, el protector y todo lo del día. Está hecho en loneta de colores, una tela firme que aguanta arena y uso. Tiene dos asas de cinta mochilera para llevarlo en la mano o al hombro, y una tira larga fija para cruzarlo y tener las manos libres.",
+    medidas: "65 × 48 cm",
+    tela: "loneta de colores",
+    detalles: "",
+    colores: [
+      { nombre: "Cuadrillé fucsia, rosa y salmón", corto: "Cuadrillé", muestra: "repeating-linear-gradient(0deg,rgba(214,51,132,.55) 0 3px,transparent 3px 6px),repeating-linear-gradient(90deg,rgba(242,140,120,.8) 0 3px,#F6B8CF 3px 6px)", fotos: ["img/riva-v2-1.jpg", "img/riva-v2-2.jpg", "img/riva-v2-3d.jpg", "img/riva-v2-4b.jpg"] }
+    ]
+  },
+  {
+    id: "capri-lino", nombre: "Capri Lino", lema: "Clásico. Atemporal.",
+    precio: 89900,
+    tono: "#E1E6D6", acento: "#5B7449",
+    descripcion: "Capri es el único de la colección que cierra con cierre: lo que llevás queda adentro, sin arena. Viene en dos versiones: Capri Lino y Capri Nácar.\nEn lino rayado, en tonos verde y beige. Las rayas van horizontales y parejas en las dos caras.",
+    medidas: "57 × 53 cm; parado mide unos 47 cm de alto",
+    tela: "lino rayado",
+    detalles: "",
+    colores: [
+      { nombre: "Rayado verde y beige", corto: "Verde y beige", muestra: "repeating-linear-gradient(90deg,#EFE6D6 0 3px,#6E8B5A 3px 6px)", fotos: ["img/capri-lino-v2-1.jpg", "img/capri-lino-v2-2.jpg", "img/capri-lino-v2-3b.jpg", "img/capri-lino-v2-4.jpg"] }
+    ]
+  },
+  {
+    id: "capri-nacar", nombre: "Capri Nácar", lema: "Clásico. Atemporal.",
+    precio: 78900,
+    tono: "#EADFD3", acento: "#7A5A44",
+    descripcion: "Capri es el único de la colección que cierra con cierre: lo que llevás queda adentro, sin arena. Viene en dos versiones: Capri Lino y Capri Nácar.\nEn tusor marrón y beige rayado, una tela con la textura natural del lino y caída suave. Las rayas van horizontales y parejas en las dos caras.",
+    medidas: "57 × 53 cm; parado mide unos 47 cm de alto",
+    tela: "tusor rayado",
+    detalles: "",
+    colores: [
+      { nombre: "Rayado marrón y beige", corto: "Marrón y beige", muestra: "repeating-linear-gradient(90deg,#EFE6D6 0 3px,#9A7558 3px 6px)", fotos: [] }
+    ]
+  }
+];
+
+/* ===================================================================== */
+
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pesos = new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 });
+const precioTxt = (n) => (n == null ? "Precio a confirmar" : pesos.format(n));
+// Precio de un color: si el color tiene su propio precio, ese; si no, el del bolso.
+const precioDe = (p, color) => { const c = p.colores[color]; return c && c.precio != null ? c.precio : p.precio; };
+const precioTarjeta = (p) => { const ps = p.colores.map((k, i) => precioDe(p, i)).filter((x) => x != null); if (!ps.length) return precioTxt(null); const min = Math.min(...ps), max = Math.max(...ps); return min === max ? pesos.format(min) : "Desde " + pesos.format(min); };
+const conDescuento = (n) => Math.round(n * (1 - CONFIG.descuentoTransferencia / 100));
+const producto = (id) => PRODUCTOS.find((p) => p.id === id);
+
+/* ---------- Carrito (se guarda en este navegador) ---------- */
+let carrito = [];
+try { carrito = JSON.parse(localStorage.getItem("cc-carrito") || "[]").filter((i) => producto(i.id) && producto(i.id).colores[i.color]); } catch (e) { carrito = []; }
+function guardar() {
+  try { localStorage.setItem("cc-carrito", JSON.stringify(carrito)); } catch (e) {}
+  const n = carrito.reduce((a, i) => a + i.cant, 0);
+  const c = $("#contador"); c.textContent = n; c.dataset.vacio = n ? "0" : "1";
+  $("#abrir-carrito").setAttribute("aria-label", n ? `Abrir carrito, ${n} ${n === 1 ? "producto" : "productos"}` : "Abrir carrito, vacío");
+}
+function agregar(id, color, cant) {
+  const ya = carrito.find((i) => i.id === id && i.color === color);
+  if (ya) ya.cant += cant; else carrito.push({ id, color, cant });
+  guardar();
+}
+function totales() {
+  let total = 0, completo = true, unidades = 0;
+  carrito.forEach((i) => { const p = producto(i.id), pr = precioDe(p, i.color); unidades += i.cant; if (pr == null) completo = false; else total += pr * i.cant; });
+  return { total, completo, unidades };
+}
+
+/* ---------- Textos de la cinta y del estilo Comporta ---------- */
+const CINTA = ["Hecho a mano", "Inspirado en Comporta", "Hecho a mano", "Inspirado en Comporta", "Hecho a mano", "Inspirado en Comporta"];
+const ESTILO = [
+  { titulo: "Las cabañas de colmo", texto: "Techos de paja tejidos a mano con juncos del río y paredes de caña o madera. La casa del pescador, convertida en símbolo del lugar.", fondo: "#E3D5BD", tinta: "#3E2A20", dibujo: "M6 34 L32 10 L58 34 M14 28 V56 H50 V28 M27 56 V42 H37 V56" },
+  { titulo: "El puerto de Carrasqueira", texto: "Muelles de madera sobre pilotes, en medio del estuario, donde los pescadores todavía amarran sus botes.", fondo: "#E3D5BD", tinta: "#3E2A20", dibujo: "M4 24 H60 M12 24 V52 M24 24 V52 M36 24 V52 M48 24 V52 M4 44 C12 40 20 48 28 44 S44 40 60 44" },
+  { titulo: "Casas na Areia", texto: "Casas con piso de arena, del arquitecto Manuel Aires Mateus. El ejemplo más conocido de cómo se vive hoy el estilo.", fondo: "#E3D5BD", tinta: "#3E2A20", dibujo: "M18 54 V30 A14 14 0 0 1 46 30 V54 M4 56 C20 51 44 60 60 55" },
+  { titulo: "Nuestros bolsos", texto: "De esas cabañas tomamos lo esencial: lo simple, lo hecho a mano y los colores de la arena y el mar. Así nacen nuestros bolsos, para vivir el verano con la misma calma.", fondo: "#E3D5BD", tinta: "#3E2A20", dibujo: "M12 26 H52 L47 56 H17 Z M23 26 V19 A9 9 0 0 1 41 19 V26" }
+];
+let estiloAbierto = 0;
+function abrirPanel(i) {
+  estiloAbierto = i;
+  document.querySelectorAll(".panel-e").forEach((b) => { const on = Number(b.dataset.i) === i; b.classList.toggle("abierto", on); b.setAttribute("aria-expanded", on); });
+}
+// En compu, el panel se abre si el mouse se queda quieto un momento encima (evita saltos mientras se mueve)
+let esperaPanel = null, panelBloqueado = false;
+document.addEventListener("mouseover", (e) => {
+  const b = e.target.closest(".panel-e");
+  clearTimeout(esperaPanel);
+  if (!b || panelBloqueado || b.classList.contains("abierto") || !matchMedia("(hover: hover)").matches) return;
+  esperaPanel = setTimeout(() => {
+    abrirPanel(Number(b.dataset.i));
+    panelBloqueado = true; setTimeout(() => { panelBloqueado = false; }, 800);
+  }, 220);
+});
+
+/* ---------- Aparición suave al hacer scroll ---------- */
+let observador = null;
+const sinMovimiento = (() => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } })();
+if ("IntersectionObserver" in window && !sinMovimiento) {
+  document.documentElement.classList.add("js-revelar");
+  observador = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("visto"); observador.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
+}
+function iniciarRevelado() {
+  document.querySelectorAll("[data-revelar]:not(.visto)").forEach((el) => { if (observador) observador.observe(el); else el.classList.add("visto"); });
+}
+
+/* ---------- Nuestra historia (capítulos que pasan solos) ---------- */
+const HISTORIA = [
+  { titulo: "Nosotras", texto: "Somos Agustina y Lucía. Primas, amigas y compañeras de veranos desde siempre. Casa Comporta es lo primero que creamos juntas.", fotos: [["img/historia-1.jpg", "Con el Capri Lino al hombro junto a unos jarrones"], ["img/historia-2b.jpg", "Con el Capri Lino al hombro frente a una pared de cuadros"]] },
+  { titulo: "La idea", texto: "Nació de lo que más nos gusta: los días largos de playa, los colores cálidos, las tardes con amigas y familia. Queríamos un bolso a la altura de esos momentos.", fotos: [["img/historia-3.jpg", "Con el Riva cuadrillé al borde de la pileta"], ["img/historia-4.jpg", "Sentada en un banco con el Riva cuadrillé"]] },
+  { titulo: "Comporta", texto: "En un viaje descubrimos Comporta y su manera de vivir: simple, cálida, sin apuro. Nos quedamos con esa sensación y la trajimos a la Argentina.", fotos: [["video/playa.jpg", "Playa escondida entre acantilados en la costa de Portugal"], ["video/olas.jpg", "Olas llegando a la orilla vistas desde arriba"]] },
+  { titulo: "Tu bolso", texto: "Lo pensamos para que te acompañe más de una temporada: con color, pero clásico; fácil de llevar con todo. Ese bolso que siempre elegís y que nunca pasa desapercibido.", fotos: [["img/historia-5.jpg", "Con el Cala al hombro en un sillón"], ["img/historia-6.jpg", "Cala apoyado en un puf tejido, visto desde arriba"]] }
+];
+let capActual = 0;
+const capsHTML = () => HISTORIA.map((c, i) => `<button class="cap" role="tab" data-accion="cap" data-i="${i}" aria-selected="${i === capActual}" aria-controls="cap-${i}" data-hecho="${i < capActual}"><span class="cap-barra"><i></i></span><span class="cap-nombre"><span class="cap-num">${String(i + 1).padStart(2, "0")}</span>${esc(c.titulo)}</span></button>`).join("");
+function irCap(i) {
+  capActual = (i + HISTORIA.length) % HISTORIA.length;
+  const caps = $(".caps"); if (!caps) return;
+  caps.innerHTML = capsHTML();
+  document.querySelectorAll(".cap-texto").forEach((p, k) => { p.hidden = k !== capActual; });
+  // Cambia las fotos con un fundido suave
+  const fotos = document.querySelectorAll(".fotos-par img");
+  fotos.forEach((img) => img.classList.add("cambiando"));
+  setTimeout(() => {
+    fotos.forEach((img, k) => { const f = HISTORIA[capActual].fotos[k]; if (f) { img.src = f[0]; img.alt = f[1]; } });
+    setTimeout(() => fotos.forEach((img) => img.classList.remove("cambiando")), 60);
+  }, 320);
+}
+document.addEventListener("animationend", (e) => { if (e.animationName === "llenar" && e.target.closest(".cap[aria-selected='true']")) irCap(capActual + 1); });
+
+/* ---------- Videos de la portada (se alternan solos) ---------- */
+const VIDEOS = [
+  { nombre: "Playa", src: "video/playa.mp4", poster: "video/playa.jpg" },
+  { nombre: "Olas", src: "video/olas.mp4", poster: "video/olas.jpg" }
+];
+let videoActual = 0, videoPausado = false;
+try { videoPausado = matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+
+function iniciarPortada() {
+  const vids = [...document.querySelectorAll(".portada-video")];
+  if (!vids.length) return;
+  vids.forEach((v) => {
+    v.muted = true;
+    v.addEventListener("ended", () => { if (Number(v.dataset.v) === videoActual) mostrarVideo((videoActual + 1) % VIDEOS.length); });
+  });
+  mostrarVideo(videoActual, true);
+  // Pausa el video cuando la portada no se ve, para que el resto de la página vaya fluida
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((ents) => ents.forEach((en) => {
+      const v = $(`.portada-video[data-v="${videoActual}"]`); if (!v || videoPausado) return;
+      if (en.isIntersecting) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
+    })).observe($("#portada"));
+  }
+}
+function mostrarVideo(i, inicio) {
+  const vids = [...document.querySelectorAll(".portada-video")];
+  if (!vids.length) return;
+  videoActual = i;
+  vids.forEach((v) => {
+    const on = Number(v.dataset.v) === i;
+    if (on) { v.dataset.on = "1"; if (!inicio || v.currentTime > 0) v.currentTime = 0; if (!videoPausado) { const p = v.play(); if (p) p.catch(() => {}); } }
+    else { delete v.dataset.on; setTimeout(() => { if (Number(v.dataset.v) !== videoActual) v.pause(); }, 1400); }
+  });
+  document.querySelectorAll(".portada-punto").forEach((b) => b.setAttribute("aria-pressed", Number(b.dataset.i) === i));
+  const bp = $(".portada-pausa"); if (bp) { bp.innerHTML = videoPausado ? ICONO.play : ICONO.pausa; bp.setAttribute("aria-label", videoPausado ? "Reproducir video" : "Pausar video"); }
+}
+function alternarPausa() {
+  videoPausado = !videoPausado;
+  const v = $(`.portada-video[data-v="${videoActual}"]`);
+  if (v) { if (videoPausado) v.pause(); else { const p = v.play(); if (p) p.catch(() => {}); } }
+  mostrarVideo(videoActual, true);
+}
+// Movimiento suave del video al hacer scroll
+let scrollPendiente = false;
+window.addEventListener("scroll", () => {
+  if (scrollPendiente) return;
+  scrollPendiente = true;
+  requestAnimationFrame(() => {
+    scrollPendiente = false;
+    const m = $(".portada-medio"); if (!m || videoPausado) return;
+    const y = window.scrollY;
+    if (y > 1000) return; // la portada ya no se ve: no hace falta moverla
+    m.style.transform = `translate3d(0, ${Math.round(y * 0.2)}px, 0)`;
+  });
+}, { passive: true });
+
+/* ---------- Envío por provincia ---------- */
+const ZONAS = {
+  "Buenos Aires": "centro", "CABA": "centro", "Catamarca": "norte", "Chaco": "norte", "Chubut": "patagonia",
+  "Córdoba Capital y alrededores": "capital", "Córdoba (interior)": "cordoba", "Corrientes": "norte", "Entre Ríos": "centro", "Formosa": "norte", "Jujuy": "norte",
+  "La Pampa": "centro", "La Rioja": "norte", "Mendoza": "centro", "Misiones": "norte", "Neuquén": "patagonia",
+  "Río Negro": "patagonia", "Salta": "norte", "San Juan": "centro", "San Luis": "centro", "Santa Cruz": "patagonia",
+  "Santa Fe": "centro", "Santiago del Estero": "norte", "Tierra del Fuego": "patagonia", "Tucumán": "norte"
+};
+let provElegida = "";
+try { provElegida = localStorage.getItem("cc-provincia") || ""; } catch (e) {}
+if (!ZONAS[provElegida]) provElegida = "";
+function costoEnvio() {
+  if (!provElegida) return undefined;
+  const t = totales();
+  if (CONFIG.envioGratisDesde != null && t.completo && t.total >= CONFIG.envioGratisDesde) return 0;
+  const c = CONFIG.costoEnvio[ZONAS[provElegida]];
+  return c == null ? null : c;
+}
+function resultadoEnvio() {
+  const c = costoEnvio();
+  if (c === undefined) return CONFIG.envioGratisDesde != null ? `Envío gratis en compras desde ${pesos.format(CONFIG.envioGratisDesde)}.` : "Elegí tu provincia para ver el costo.";
+  if (c === 0) return `Envío gratis a ${provElegida}.`;
+  const zona = ZONAS[provElegida];
+  if (c === null) return zona === "capital" ? "En Córdoba Capital y alrededores acordamos la entrega con vos por WhatsApp." : `Envío por correo a ${provElegida}: te confirmamos el costo por WhatsApp.`;
+  return zona === "capital" ? `Entrega en Córdoba Capital y alrededores: ${pesos.format(c)} (estimado).` : `Envío por correo a ${provElegida}: ${pesos.format(c)} (estimado).`;
+}
+const opcionesProv = () => `<option value="">Elegí tu provincia</option>` + Object.keys(ZONAS).map((p) => `<option${p === provElegida ? " selected" : ""}>${esc(p)}</option>`).join("");
+const widgetEnvio = (id) => `<div class="calc-envio"><label for="${id}">Calculá tu envío</label><select id="${id}" class="prov-envio">${opcionesProv()}</select><p class="nota" data-res-envio>${esc(resultadoEnvio())}</p></div>`;
+
+/* ---------- Íconos ---------- */
+const ICONO = {
+  envio: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>',
+  pago: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M3 10h18M7 15h4"/></svg>',
+  mano: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11M10 11V5a1.5 1.5 0 0 1 3 0v6M13 11V6a1.5 1.5 0 0 1 3 0v6M16 12v-2.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3.5 15a1.5 1.5 0 0 1 2.5-1.7L7 14.5"/></svg>',
+  wa: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 19.5l1.3-3.9A7.8 7.8 0 1 1 8.2 19z"/></svg>',
+  pausa: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>',
+  play: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>',
+  cerrar: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'
+};
+
+/* ---------- Piezas ---------- */
+function tarjeta(p) {
+  const c = p.colores[0];
+  return `<a class="tarjeta" href="#bolso-${p.id}" style="--tono:${p.tono};--acento:${p.acento}">
+    <div class="tarjeta-foto">${c.fotos.length ? `<img src="${c.fotos[0]}" alt="Bolso ${esc(p.nombre)}, ${esc(c.nombre)}" loading="lazy">` : `<div class="proximamente"><span>Próximamente</span></div>`}${c.fotos[1] ? `<img class="foto-2" src="${c.fotos[1]}" alt="" loading="lazy">` : ""}<span class="tarjeta-ver">Ver bolso</span>${CONFIG.preventa.activa ? `<span class="sello-preventa">Preventa</span>` : ""}</div>
+    <div class="tarjeta-fila"><span class="tarjeta-nombre">${esc(p.nombre)}</span><span class="precio">${precioTarjeta(p)}</span></div>
+    ${p.precio != null && CONFIG.descuentoTransferencia > 0 ? `<span class="precio-transf"><b>${pesos.format(conDescuento(p.precio))}</b> con transferencia <span class="pildora">${CONFIG.descuentoTransferencia}% off</span></span>` : ""}
+    <span class="puntos">${p.colores.map((k) => `<span class="punto" style="background:${k.muestra}"></span>`).join("")}<span style="margin-left:4px">${p.colores.length === 1 ? esc(c.corto || c.nombre) : p.colores.length + " colores"}</span></span>
+  </a>`;
+}
+const beneficios = () => `<section style="border-top:1px solid var(--linea)"><div class="envoltura beneficios">
+  <div class="beneficio">${ICONO.envio}<div><b>Envíos a todo el país</b><span>O retiro sin cargo en Intercountry o Villa Allende.</span></div></div>
+  <div class="beneficio">${ICONO.pago}<div><b>Transferencia o efectivo</b><span>Efectivo al retirarlo. En Córdoba Capital, lo acordamos por WhatsApp.</span></div></div>
+  <div class="beneficio">${ICONO.mano}<div><b>Hecho a mano</b><span>Diseño argentino, espíritu de Comporta.</span></div></div>
+</div></section>`;
+
+/* ---------- Vistas ---------- */
+function vistaInicio() {
+  return `
+  <section class="portada" id="portada">
+    <div class="portada-medio" aria-hidden="true">
+      ${VIDEOS.map((v, i) => `<video class="portada-video" data-v="${i}" muted playsinline preload="${i === 0 ? "auto" : "metadata"}" poster="${v.poster}" src="${v.src}"${i === videoActual ? ' data-on="1"' : ""}></video>`).join("")}
+    </div>
+    <div class="portada-velo"></div>
+    <img class="portada-mono" src="logos/monograma-arena.svg" alt="Casa Comporta">
+    <div class="portada-contenido">
+      <p class="rotulo">Colección Verano Lento</p>
+      <h1 class="titulo t-xl">Hay días que piden ir <em>descalza</em>.</h1>
+      <p class="bajada portada-bajada">Bolsos de playa hechos a mano en Argentina, inspirados en Comporta.</p>
+      <div class="hero-botones"><a class="boton boton-cal" href="#coleccion">Ver colección</a><a class="boton boton-linea-cal" href="#nosotros">Nuestra historia</a></div>
+    </div>
+    <div class="portada-control">
+      ${VIDEOS.map((v, i) => `<button class="portada-punto" data-accion="video" data-i="${i}" aria-label="Ver video: ${esc(v.nombre)}" aria-pressed="${i === videoActual}"><span></span>${esc(v.nombre)}</button>`).join("")}
+      <button class="portada-pausa" data-accion="pausa" aria-label="Pausar video">${ICONO.pausa}</button>
+    </div>
+  </section>
+
+  <div class="cinta" aria-hidden="true"><div class="cinta-pista">${[0, 1].map(() => CINTA.map((t) => `<span>${esc(t)}</span>`).join("")).join("")}</div></div>
+
+  <section class="seccion"><div class="envoltura">
+    <div class="seccion-cabeza" data-revelar>
+      <div><p class="rotulo">Colección Verano Lento</p><h2 class="titulo t-xl">La <em>colección</em></h2></div>
+    </div>
+    <div class="grilla" data-revelar>${PRODUCTOS.map(tarjeta).join("")}<div class="grilla-frase"><p>Para la arena, el río, el mar<br> y esas <em>tardes que no querés que terminen</em>.</p></div></div>
+  </div></section>
+
+  <section class="seccion banda-arena" id="nosotros-ancla"><div class="envoltura dos-col">
+    <div class="fotos-par" data-revelar>
+      ${HISTORIA[capActual].fotos.map((f) => `<img src="${f[0]}" alt="${esc(f[1])}" loading="lazy">`).join("")}
+    </div>
+    <div class="texto-col historia" data-revelar>
+      <p class="rotulo">Nuestra historia</p>
+      <h2 class="titulo t-l">Primas, amigas y <em>socias</em>.</h2>
+      <div class="caps" role="tablist" aria-label="Capítulos de nuestra historia">${capsHTML()}</div>
+      <div class="cap-textos">${HISTORIA.map((c, i) => `<p class="cap-texto" id="cap-${i}" role="tabpanel"${i === capActual ? "" : " hidden"}>${esc(c.texto)}</p>`).join("")}</div>
+    </div>
+  </div></section>
+
+  <section class="estilo" id="estilo-comporta"><div class="envoltura seccion">
+    <div class="estilo-cabeza" data-revelar>
+      <p class="rotulo">Nuestra inspiración</p>
+      <h2 class="titulo t-l">¿Qué es el <em>estilo Comporta</em>?</h2>
+      <p class="bajada">El estilo Comporta viene de Comporta, un pueblo costero de Portugal. A partir de los 2000 empezó a atraer a gente del diseño, la moda y la arquitectura que buscaba un refugio tranquilo. Un lujo que no se nota por lo caro o lo brillante, sino por la calma y la calidad de los materiales.</p>
+      <ul class="materiales" aria-label="Materiales del estilo Comporta"><li>Lino</li><li>Algodón crudo</li><li>Rafia</li><li>Mimbre</li><li>Junco</li><li>Madera</li><li>Cerámica</li><li>Piedra</li></ul>
+      <p class="nota" style="margin:8px 0 0">Tocá cada uno para conocerlo.</p>
+    </div>
+    <div class="paneles" data-revelar>
+      ${ESTILO.map((e, i) => `<button class="panel-e${i === estiloAbierto ? " abierto" : ""}" data-accion="panel" data-i="${i}" aria-expanded="${i === estiloAbierto}" style="--fondo:${e.fondo};--tinta:${e.tinta}">
+        <svg class="panel-dibujo" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="${e.dibujo}"/></svg>
+        <span class="panel-titulo">${esc(e.titulo)}</span>
+        <span class="panel-texto">${esc(e.texto)}</span>
+        <span class="panel-mas" aria-hidden="true">+</span>
+      </button>`).join("")}
+    </div>
+  </div></section>
+
+  <section class="frase"><div class="envoltura seccion">
+    <img class="frase-mono" src="logos/monograma-arena.svg" alt="" loading="lazy">
+    <p>Bolsos que te <em>acompañan</em> todo el verano.</p>
+  </div></section>
+
+  <section class="banda-arena"><div class="envoltura seccion dos-col" style="flex-wrap:wrap-reverse">
+    <div class="texto-col" data-revelar>
+      <p class="rotulo">La entrega</p>
+      <h2 class="titulo t-l">Llega a tus manos <em>como un regalo</em>.</h2>
+      <p class="bajada" style="max-width:44ch">Preparamos cada pedido como se hacen las cosas en Comporta: a mano, sin apuro y con cuidado en cada detalle. Para que abrirlo sea el primer momento de tu verano.</p>
+    </div>
+    <div><img class="en-arco" src="img/entrega.jpg" alt="Pedido de Casa Comporta cerrado, con una tarjetita atada con el monograma" loading="lazy" style="width:100%;max-width:420px;aspect-ratio:2/3;object-fit:cover;margin-inline:auto"></div>
+  </div></section>
+
+  <section class="seccion"><div class="envoltura">
+    <div class="seccion-cabeza">
+      <div><p class="rotulo">Instagram</p><h2 class="titulo t-l">Para días <em>largos</em>.</h2></div>
+      ${CONFIG.instagram ? `<a class="etiqueta-campo" href="https://instagram.com/${esc(CONFIG.instagram)}" target="_blank" rel="noopener">Seguinos en Instagram · @${esc(CONFIG.instagram)}</a>` : `<span class="etiqueta-campo">Seguinos en Instagram</span>`}
+    </div>
+    <div class="galeria-ig" data-revelar>
+      <img src="img/dias-v2-1.jpg" alt="Riva cuadrillé con un libro y una cámara" loading="lazy">
+      <img src="img/dias-v2-2.jpg" alt="Capri Lino de cerca, sentada en un banco" loading="lazy">
+      <img src="img/dias-v2-3.jpg" alt="Cala al hombro en un sillón" loading="lazy">
+      <img src="img/dias-v2-4.jpg" alt="Riva cuadrillé sobre un tronco en el parque" loading="lazy">
+      <img src="img/dias-v2-5.jpg" alt="Capri Lino al hombro junto a una pared de piedra" loading="lazy">
+      <img src="img/dias-v2-6.jpg" alt="Cala de cerca" loading="lazy">
+    </div>
+  </div></section>
+  ${beneficios()}`;
+}
+
+function vistaColeccion() {
+  return `<section class="seccion"><div class="envoltura">
+    <div class="seccion-cabeza">
+      <div><p class="rotulo">Colección Verano Lento</p><h1 class="titulo t-l">La <em>colección</em></h1></div>
+    </div>
+    <div class="grilla">${PRODUCTOS.map(tarjeta).join("")}<div class="grilla-frase"><p>Para la arena, el río, el mar<br> y esas <em>tardes que no querés que terminen</em>.</p></div></div>
+  </div></section>${beneficios()}`;
+}
+
+let ficha = { id: null, color: 0, foto: 0, cant: 1, aviso: "" };
+function vistaProducto(id) {
+  const p = producto(id);
+  if (!p) return vistaNoEncontrada();
+  if (ficha.id !== id) ficha = { id, color: 0, foto: 0, cant: 1, aviso: "" };
+  const c = p.colores[ficha.color];
+  const foto = c.fotos[ficha.foto] || c.fotos[0];
+  const otros = PRODUCTOS.filter((x) => x.id !== id);
+  return `<div class="envoltura">
+    ${(() => { const k = PRODUCTOS.indexOf(p), ant = PRODUCTOS[(k - 1 + PRODUCTOS.length) % PRODUCTOS.length], sig = PRODUCTOS[(k + 1) % PRODUCTOS.length]; return `<div class="ficha-nav">
+      <a class="volver" href="#coleccion"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Volver a la colección</a>
+    </div>`; })()}
+    <section class="ficha" style="--tono:${p.tono};--acento:${p.acento}">
+      <div class="ficha-galeria">
+        ${!foto ? `<div class="ficha-principal ficha-prox"><div class="proximamente"><span>Próximamente</span></div></div>` : ""}<div class="ficha-principal" data-visor${!foto ? " hidden" : ""}><img src="${foto}" alt="Bolso ${esc(p.nombre)}, color ${esc(c.nombre)}"><button class="ampliar" type="button" aria-label="Ver la foto completa y hacer zoom">⤢ Ampliar</button></div>
+        ${c.fotos.length > 1 ? `<div class="puntos-fotos" aria-hidden="true">${c.fotos.map((f, i) => `<span class="${i === ficha.foto ? "activo" : ""}"></span>`).join("")}</div>` : ""}
+        ${c.fotos.length > 1 ? `<div class="miniaturas">${c.fotos.map((f, i) => `<button class="miniatura" data-accion="foto" data-i="${i}" aria-label="Ver foto ${i + 1} de ${c.fotos.length}" aria-current="${i === ficha.foto}"><img src="${f}" alt=""></button>`).join("")}</div>` : ""}
+      </div>
+      <div class="ficha-info">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <p class="rotulo">Bolso de playa</p>
+          <h1 class="titulo" style="font-size:clamp(50px,5.4vw,72px);line-height:1">${esc(p.nombre)}</h1>
+          <p style="margin:0;font-family:var(--display);font-style:italic;font-size:22px">${esc(p.lema)}</p>
+        </div>
+        <div class="ficha-precios">
+          <span class="grande">${precioTxt(precioDe(p, ficha.color))}</span>
+          ${CONFIG.descuentoTransferencia > 0 ? (p.precio != null ? `<span><b style="font-weight:500">${pesos.format(conDescuento(p.precio))}</b> con transferencia (${CONFIG.descuentoTransferencia}% off)</span>` : `<span>${CONFIG.descuentoTransferencia}% off pagando con transferencia</span>`) : ""}
+        </div>
+        ${avisoPreventa()}
+        ${p.descripcion.split("\n").map((t) => `<p class="bajada" style="font-size:16px">${esc(t)}</p>`).join("")}
+        <div>
+          <span class="etiqueta-campo">Color: <b style="font-weight:500">${esc(c.nombre)}</b></span>
+          ${p.colores.length < 2 ? "" : `<div class="muestras">`}${p.colores.map((k, i) => `<button class="muestra" data-accion="color" data-i="${i}" aria-label="${esc(k.nombre)}" aria-pressed="${i === ficha.color}" style="background:${k.muestra}"></button>`).join("")}${p.colores.length < 2 ? "" : "</div>"}
+        </div>
+        <div class="compra">
+          <div class="cantidad"><button data-accion="menos" aria-label="Restar uno">−</button><output aria-live="polite">${ficha.cant}</output><button data-accion="mas" aria-label="Sumar uno">+</button></div>
+          <button class="boton boton-lleno" data-accion="agregar">Agregar al carrito</button>
+        </div>
+        <p class="aviso-ok" role="status">${esc(ficha.aviso)}</p>
+        <div class="acordeon">
+          <details open><summary>Detalles y medidas</summary><div class="cuerpo">${p.detalles ? `${esc(p.detalles)} Hecho a mano en Argentina, con atención en cada detalle.<br><br>` : ""}<b style="font-weight:500">Medidas:</b> ${esc(p.medidas)}${p.tela ? `<br><b style="font-weight:500">Tela exterior:</b> ${esc(p.tela)}` : ""}</div></details>
+          <details open><summary>Envío</summary><div class="cuerpo" style="display:flex;flex-direction:column;gap:12px">${widgetEnvio("env-ficha")}<span>${esc(CONFIG.retiro)}</span></div></details>
+          <details><summary>Para regalar</summary><div class="cuerpo">${esc(CONFIG.regalo)}</div></details>
+          <details><summary>Medios de pago</summary><div class="cuerpo">${esc(CONFIG.pagos)}</div></details>
+          <details><summary>Cuidados</summary><div class="cuerpo">Limpiar con un paño apenas húmedo y dejar secar a la sombra. Guardar en su bolsa de tela para que mantenga la forma.</div></details>
+        </div>
+      </div>
+    </section>
+    <section style="border-top:1px solid var(--linea);padding-block:clamp(56px,7vw,96px) clamp(72px,9vw,120px)">
+      <h2 class="titulo t-l" style="margin-bottom:36px">También te puede <em>gustar</em>.</h2>
+      <div class="grilla" style="max-width:900px">${otros.map(tarjeta).join("")}</div>
+    </section>
+  </div>`;
+}
+
+function filaItem(i, idx, editable) {
+  const p = producto(i.id), c = p.colores[i.color] || p.colores[0];
+  return `<div class="item">
+    ${c.fotos[0] ? `<img src="${c.fotos[0]}" alt="">` : `<div class="item-prox"></div>`}
+    <div class="item-info">
+      <div class="item-fila"><span class="item-nombre">${esc(p.nombre)}</span><span class="precio">${precioDe(p, i.color) == null ? "A confirmar" : pesos.format(precioDe(p, i.color) * i.cant)}</span></div>
+      <span class="item-color">${esc(c.nombre)}${editable ? "" : ` · ${i.cant} u.`}</span>
+      ${editable ? `<div class="item-acciones">
+        <div class="cantidad"><button data-accion="item-menos" data-i="${idx}" aria-label="Restar uno de ${esc(p.nombre)}">−</button><output>${i.cant}</output><button data-accion="item-mas" data-i="${idx}" aria-label="Sumar uno de ${esc(p.nombre)}">+</button></div>
+        <button class="quitar" data-accion="item-quitar" data-i="${idx}">Quitar</button>
+      </div>` : ""}
+    </div>
+  </div>`;
+}
+
+function bloqueTotales(retiro = false) {
+  const t = totales();
+  const c = retiro ? 0 : costoEnvio();
+  const envioTxt = retiro ? "Retiro sin cargo" : c === undefined ? "Elegí tu provincia" : c === 0 ? "Gratis" : c === null ? "A confirmar" : pesos.format(c);
+  const filaEnvio = `<div class="fila-total"><span>Envío</span><span>${envioTxt}</span></div>`;
+  if (!t.completo) return `${filaEnvio}<div class="fila-total"><span class="t">Total</span><span>A confirmar</span></div><p class="nota">Te confirmamos el total por WhatsApp.</p>`;
+  const conocido = typeof c === "number";
+  const envioNum = conocido ? c : 0;
+  return `<div class="fila-total"><span>Subtotal</span><span>${pesos.format(t.total)}</span></div>
+    ${filaEnvio}
+    <div class="fila-total"><span class="t">Total</span><span style="font-size:19px;font-weight:400">${pesos.format(t.total + envioNum)}</span></div>
+    ${CONFIG.descuentoTransferencia > 0 ? `<p class="nota">${pesos.format(conDescuento(t.total) + envioNum)} con transferencia${conocido ? "" : ", más el envío"}.</p>` : (conocido ? "" : `<p class="nota">Más el envío, que te confirmamos por WhatsApp.</p>`)}`;
+}
+
+function panelCarrito() {
+  const vacio = !carrito.length;
+  return `<div class="velo" data-accion="cerrar-carrito"></div>
+  <aside class="panel" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito">
+    <div class="panel-cabeza"><h2 id="titulo-carrito" class="titulo" style="font-size:30px">Tu <em>carrito</em></h2><button class="icono-btn" data-accion="cerrar-carrito" aria-label="Cerrar carrito">${ICONO.cerrar}</button></div>
+    <div class="panel-cuerpo">${vacio ? `<div class="vacio"><p>Tu carrito está vacío, por ahora.</p><a class="boton boton-lleno" href="#coleccion" data-accion="cerrar-carrito">Ver colección</a></div>` : carrito.map((i, k) => filaItem(i, k, true)).join("")}</div>
+    ${vacio ? "" : `<div class="panel-pie">${avisoPreventa()}${widgetEnvio("env-panel")}<div id="panel-totales" style="display:flex;flex-direction:column;gap:10px">${bloqueTotales()}</div><a class="boton boton-lleno boton-ancho" href="#finalizar" data-accion="cerrar-carrito">Finalizar compra</a></div>`}
+  </aside>`;
+}
+
+function vistaFinalizar() {
+  if (!carrito.length) return `<div class="envoltura"><div class="vacio" style="padding-block:96px"><p>Tu carrito está vacío, por ahora.</p><a class="boton boton-lleno" href="#coleccion">Ver colección</a></div></div>`;
+  return `<div class="envoltura"><div class="checkout">
+    <form id="form-pedido" novalidate>
+      <div style="display:flex;flex-direction:column;gap:12px"><p class="rotulo">Último paso</p><h1 class="titulo t-l">Finalizar <em>compra</em></h1>
+      <p class="bajada" style="font-size:15px">Completá tus datos y tu pedido nos llega armado por WhatsApp. Ahí te confirmamos el envío y la forma de pago.</p></div>
+      <fieldset><legend>Tus datos</legend>
+        <div class="campos">
+          <div class="campo"><label for="f-nombre">Nombre y apellido</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
+          <div class="campo"><label for="f-tel">Celular</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          <div class="campo"><label for="f-mail">Email</label><input id="f-mail" name="mail" type="email" autocomplete="email"></div>
+        </div>
+      </fieldset>
+      <fieldset><legend>Entrega</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="entrega" value="Envío a domicilio" checked><span><b>Envío a domicilio</b><small>En Córdoba lo coordinamos con vos; al resto del país, por correo.</small></span></label>
+          <label class="opcion"><input type="radio" name="entrega" value="Retiro"><span><b>Retiro sin cargo</b><small>En Intercountry o Villa Allende, coordinando día y horario.</small></span></label>
+        </div>
+        <div class="campos" id="campos-envio">
+          <div class="campo" style="grid-column:1/-1"><label for="f-dir">Dirección</label><input id="f-dir" name="dir" autocomplete="street-address"></div>
+          <div class="campo"><label for="f-ciudad">Ciudad</label><input id="f-ciudad" name="ciudad" autocomplete="address-level2"></div>
+          <div class="campo"><label for="f-prov">Provincia</label><select id="f-prov" name="prov" class="prov-envio" autocomplete="address-level1">${opcionesProv()}</select></div>
+          <div class="campo"><label for="f-cp">Código postal</label><input id="f-cp" name="cp" inputmode="numeric" autocomplete="postal-code"></div>
+          <p class="nota" style="grid-column:1/-1;margin:0;padding:14px 16px;background:var(--arena);border-radius:var(--radio)"><b style="font-weight:500">Córdoba Capital y alrededores:</b> acordamos la entrega con vos por WhatsApp.<br><b style="font-weight:500">Resto de Córdoba y del país:</b> enviamos por correo, a cargo de quien compra.<br>Te pasamos todos los detalles por WhatsApp.</p>
+        </div>
+      </fieldset>
+      <fieldset><legend>¿Es para regalar?</legend>
+        <label class="check"><input type="checkbox" id="f-regalo" name="regalo" value="si"> Sí, preparalo para regalar con una tarjeta</label>
+        <div class="campo" id="campo-dedicatoria" hidden><label for="f-dedicatoria">Dedicatoria para la tarjeta</label><textarea id="f-dedicatoria" name="dedicatoria" maxlength="300" placeholder="Ej.: ¡Feliz cumple, Juli! Para tus días de playa."></textarea></div>
+      </fieldset>
+      <fieldset><legend>Pago</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="pago" value="Transferencia" checked><span><b>Transferencia${CONFIG.descuentoTransferencia > 0 ? ` · ${CONFIG.descuentoTransferencia}% off` : ""}</b><small>Te pasamos el CBU o alias.</small></span></label>
+          <label class="opcion"><input type="radio" name="pago" value="Efectivo"><span><b>Efectivo</b><small>Al retirarlo. En Córdoba Capital lo acordamos por WhatsApp; envíos por correo, solo transferencia.</small></span></label>
+        </div>
+        <div class="campo"><label for="f-nota">Nota (opcional)</label><textarea id="f-nota" name="nota" placeholder="Algo que tengamos que saber del pedido."></textarea></div>
+      </fieldset>
+      <p class="error" id="error" role="alert"></p>
+      <button class="boton boton-lleno" type="submit" style="align-self:flex-start;min-width:260px">Confirmar pedido</button>
+    </form>
+    <aside class="resumen" aria-label="Resumen del pedido">
+      <h2 class="etiqueta-campo" style="margin:0;font-weight:500">Tu pedido</h2>
+      ${avisoPreventa()}
+      <div>${carrito.map((i, k) => filaItem(i, k, false)).join("")}</div>
+      <div id="resumen-totales" style="display:flex;flex-direction:column;gap:10px">${bloqueTotales()}</div>
+    </aside>
+  </div></div>`;
+}
+
+let ultimoPedido = "", ultimoInfo = null;
+function pasosSiguientes() {
+  const inf = ultimoInfo; if (!inf) return "";
+  const conEnvio = inf.modo !== "retiro";
+  const pagar = inf.transferencia
+    ? (conEnvio ? "Transferís ese total al alias de abajo y nos mandás el comprobante." : "Transferís el total y nos mandás el comprobante.")
+    : (conEnvio ? "La forma de pago la acordamos por WhatsApp junto con la entrega." : "Lo pagás en efectivo cuando lo retirás.");
+  const pasos = {
+    correo: ["Te respondemos por WhatsApp con el costo del correo y el total final.", pagar, "Despachamos tu pedido y te pasamos el número de seguimiento."],
+    uber: ["Te escribimos por WhatsApp para acordar la entrega y confirmarte el total.", pagar, "Te lo entregamos el día que acordemos."],
+    retiro: ["Te respondemos por WhatsApp para coordinar día y horario.", pagar, "Lo retirás en Intercountry o Villa Allende."]
+  }[inf.modo];
+  const filas = inf.total == null ? "" : conEnvio
+    ? `<div class="fila-total"><span>Bolsos</span><span>${pesos.format(inf.total)}</span></div>
+       <div class="fila-total"><span>Envío</span><span>Te lo confirmamos por WhatsApp</span></div>`
+    : `<div class="fila-total"><span>${inf.transferencia ? "A transferir" : "A pagar"}</span><span style="font-weight:400">${pesos.format(inf.total)}</span></div>`;
+  const datos = inf.transferencia && CONFIG.alias
+    ? `<p class="nota">${conEnvio ? "<b style=\"font-weight:500\">Transferí cuando te confirmemos el total con el envío.</b><br>" : ""}Alias: <b style="font-weight:500;user-select:all">${esc(CONFIG.alias)}</b>${CONFIG.titular ? ` · Titular: ${esc(CONFIG.titular)}` : ""}</p>`
+    : "";
+  return `<div class="resumen" style="max-width:560px;gap:16px">
+    <h2 class="etiqueta-campo" style="margin:0;font-weight:500">Qué sigue</h2>
+    <ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:15px">${pasos.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>
+    ${filas ? `<div style="padding-top:12px;border-top:1px solid rgba(62,42,32,.2);display:flex;flex-direction:column;gap:8px">${filas}</div>` : ""}
+    ${datos}
+  </div>`;
+}
+function vistaListo() {
+  if (!ultimoPedido) { setTimeout(() => irA("inicio")); return ""; }
+  const wa = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(ultimoPedido)}`;
+  return `<div class="envoltura"><section class="confirmacion">
+    <p class="rotulo">Pedido armado</p>
+    <h1 class="titulo t-l">Gracias por <em>elegirnos</em>.</h1>
+    <p class="bajada">Te abrimos WhatsApp con tu pedido listo: solo tenés que tocar enviar. Si no se abrió, usá el botón de abajo.</p>
+    ${pasosSiguientes()}
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="boton boton-lleno" href="${wa}" target="_blank" rel="noopener">${ICONO.wa} Enviar por WhatsApp</a>
+      <button class="boton boton-linea" data-accion="copiar">Copiar pedido</button>
+    </div>
+    <p class="aviso-ok" id="copiado" role="status" style="margin:0"></p>
+    ${CONFIG.whatsapp ? `<p class="nota">Nuestro WhatsApp: +${esc(CONFIG.whatsapp)}</p>` : ""}
+    <pre class="texto-pedido" id="texto-pedido">${esc(ultimoPedido)}</pre>
+  </section></div>`;
+}
+
+function vistaAyuda() {
+  return `<div class="envoltura"><section class="ayuda">
+    <div><p class="rotulo">Ayuda</p><h1 class="titulo t-l">Todo lo que <em>necesitás saber</em></h1><p class="bajada" style="font-size:16px">Si te queda alguna duda, escribinos y te respondemos.</p></div>
+    <div class="acordeon">
+      <details open><summary>Envíos y retiro</summary><div class="cuerpo">${esc(CONFIG.envios)}<br><br>${esc(CONFIG.retiro)}</div></details>
+      <details><summary>Medios de pago</summary><div class="cuerpo">${esc(CONFIG.pagos)}</div></details>
+      <details><summary>Cambios</summary><div class="cuerpo">${esc(CONFIG.cambios)}</div></details>
+      <details><summary>Fallas</summary><div class="cuerpo">${esc(CONFIG.fallas)}</div></details>
+      <details><summary>Guía de medidas</summary><div class="cuerpo"><div class="tabla-medidas"><table>
+        <thead><tr><th scope="col">Modelo</th><th scope="col">Medidas</th></tr></thead>
+        <tbody>${PRODUCTOS.map((p) => `<tr><td>${esc(p.nombre)}</td><td>${esc(p.medidas)}</td></tr>`).join("")}</tbody>
+      </table></div></div></details>
+      <details><summary>Cuidado del bolso</summary><div class="cuerpo">Limpiá con un paño apenas húmedo y dejá secar a la sombra. Evitá dejarlo mojado o al sol fuerte por muchas horas. Guardalo en su bolsa de tela, relleno con papel, para que mantenga la forma.</div></details>
+    </div>
+  </section></div>`;
+}
+
+function vistaArrepentimiento() {
+  return `<div class="envoltura"><section class="ayuda">
+    <div><p class="rotulo">Botón de arrepentimiento</p><h1 class="titulo t-l">Cancelar una <em>compra</em></h1><p class="bajada" style="font-size:16px">${esc(CONFIG.arrepentimiento)}</p></div>
+    <form id="form-arrep" novalidate style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px">
+      <div class="campos">
+        <div class="campo"><label for="a-nombre">Nombre y apellido</label><input id="a-nombre" name="nombre" autocomplete="name"></div>
+        <div class="campo"><label for="a-tel">Celular</label><input id="a-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel"></div>
+        <div class="campo"><label for="a-fecha">Fecha de compra</label><input id="a-fecha" name="fecha" type="date"></div>
+        <div class="campo"><label for="a-bolso">Bolso que compraste</label><input id="a-bolso" name="bolso" placeholder="Ej.: Cala"></div>
+      </div>
+      <div class="campo"><label for="a-motivo">Comentario (opcional)</label><textarea id="a-motivo" name="motivo"></textarea></div>
+      <p class="error" id="error-arrep" role="alert"></p>
+      <button class="boton boton-lleno" type="submit" style="align-self:flex-start">Preparar pedido de cancelación</button>
+      <a class="boton boton-linea" id="arrep-link" href="https://wa.me/" target="_blank" rel="noopener" hidden style="align-self:flex-start">${ICONO.wa} Enviar por WhatsApp</a>
+      <p class="nota">Armamos el mensaje con tus datos para que lo mandes por WhatsApp. Te respondemos con los pasos para la devolución.</p>
+    </form>
+  </section></div>`;
+}
+function prepararArrepentimiento() {
+  const f = $("#form-arrep"); if (!f) return;
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f).entries());
+    if (!d.nombre.trim() || !d.tel.trim() || !d.fecha || !d.bolso.trim()) { $("#error-arrep").textContent = "Completá tu nombre, celular, la fecha de compra y el bolso."; return; }
+    $("#error-arrep").textContent = "";
+    const txt = ["Hola Casa Comporta, quiero cancelar una compra (botón de arrepentimiento).", "", `Nombre: ${d.nombre.trim()}`, `Celular: ${d.tel.trim()}`, `Fecha de compra: ${d.fecha}`, `Bolso: ${d.bolso.trim()}`, d.motivo.trim() ? `Comentario: ${d.motivo.trim()}` : null].filter((x) => x !== null).join("\n");
+    const l = $("#arrep-link"); l.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`; l.hidden = false; l.focus();
+  });
+}
+
+function vistaNoEncontrada() {
+  return `<div class="envoltura"><div class="vacio" style="padding-block:96px"><p>No encontramos esta página.</p><a class="boton boton-lleno" href="#inicio">Volver al inicio</a></div></div>`;
+}
+
+/* ---------- Preventa ---------- */
+function avisoPreventa() {
+  if (!CONFIG.preventa.activa) return "";
+  return `<p class="aviso-preventa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span><b>Preventa.</b> ${CONFIG.preventa.entrega ? `Tu bolso te llega ${esc(CONFIG.preventa.entrega)}.` : "Encargá el tuyo para este verano y coordinamos la entrega por WhatsApp."}</span></p>`;
+}
+
+/* ---------- Medición: Google Analytics y píxel de Meta (solo si están cargados en CONFIG) ---------- */
+function cargarMedicion() {
+  try {
+    if (CONFIG.googleAnalytics) {
+      const s = document.createElement("script"); s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(CONFIG.googleAnalytics)}`; document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date()); gtag("config", CONFIG.googleAnalytics, { send_page_view: false });
+    }
+    if (CONFIG.metaPixel) {
+      !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+      fbq("init", CONFIG.metaPixel);
+    }
+  } catch (e) {}
+}
+function medir(evento, datos) {
+  try {
+    if (window.gtag) gtag("event", evento.ga, datos || {});
+    if (window.fbq && evento.meta) fbq("track", evento.meta, datos || {});
+  } catch (e) {}
+}
+
+/* ---------- Títulos de cada página (para Google y la pestaña del navegador) ---------- */
+function tituloPagina(h) {
+  const p = h.startsWith("bolso-") ? producto(h.slice(6)) : null;
+  if (p) return `${p.nombre} · Bolso de playa · Casa Comporta`;
+  return { coleccion: "Colección · Casa Comporta", ayuda: "Ayuda · Casa Comporta", finalizar: "Finalizar compra · Casa Comporta", arrepentimiento: "Botón de arrepentimiento · Casa Comporta" }[h] || "Casa Comporta · Bolsos de playa hechos a mano";
+}
+
+/* ---------- Navegación ---------- */
+function ruta() {
+  const h = actual;
+  let html, navActual = "";
+  if (h === "inicio" || h === "") html = vistaInicio();
+  else if (h === "nosotros") { html = vistaInicio(); navActual = "nosotros"; }
+  else if (h === "coleccion") { html = vistaColeccion(); navActual = "coleccion"; }
+  else if (h.startsWith("bolso-")) { html = vistaProducto(h.slice(6)); navActual = "coleccion"; }
+  else if (h === "finalizar") html = vistaFinalizar();
+  else if (h === "listo") html = vistaListo();
+  else if (h === "ayuda") { html = vistaAyuda(); navActual = "ayuda"; }
+  else if (h === "arrepentimiento") { html = vistaArrepentimiento(); navActual = "ayuda"; }
+  else html = vistaNoEncontrada();
+  $("#vista").innerHTML = html;
+  document.title = tituloPagina(h);
+  medir({ ga: "page_view", meta: "PageView" }, { page_title: document.title, page_location: location.href });
+  if (h.startsWith("bolso-")) { const pv = producto(h.slice(6)); if (pv) medir({ ga: "view_item", meta: "ViewContent" }, { content_name: pv.nombre, value: pv.precio || 0, currency: "ARS" }); }
+  if (h === "finalizar") medir({ ga: "begin_checkout", meta: "InitiateCheckout" }, { value: totales().total, currency: "ARS" });
+  if ($("#capas").innerHTML) { $("#capas").innerHTML = ""; document.body.style.overflow = ""; }
+  document.querySelectorAll(".nav a").forEach((a) => { if (a.getAttribute("href") === "#" + navActual) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  if (h === "nosotros") { const n = $("#nosotros-ancla"); if (n) n.scrollIntoView(); }
+  else window.scrollTo(0, 0);
+  if (h === "finalizar") prepararFormulario();
+  if (h === "arrepentimiento") prepararArrepentimiento();
+  if ($("#portada")) iniciarPortada();
+  iniciarRevelado();
+  const p = h.startsWith("bolso-") ? producto(h.slice(6)) : null;
+  const msj = p ? `Hola Casa Comporta, quería consultar por el bolso ${p.nombre}.` : "Hola Casa Comporta, tengo una consulta.";
+  $("#wa-flotante").href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msj)}`;
+}
+
+document.addEventListener("change", (e) => {
+  if (!e.target.classList.contains("prov-envio")) return;
+  provElegida = e.target.value;
+  try { localStorage.setItem("cc-provincia", provElegida); } catch (err) {}
+  document.querySelectorAll(".prov-envio").forEach((s) => { if (s !== e.target) s.value = provElegida; });
+  document.querySelectorAll("[data-res-envio]").forEach((el) => { el.textContent = resultadoEnvio(); });
+  if ($("#panel-totales")) $("#panel-totales").innerHTML = bloqueTotales();
+  const f = $("#form-pedido");
+  if (f && $("#resumen-totales")) $("#resumen-totales").innerHTML = bloqueTotales(f.entrega.value !== "Envío a domicilio");
+});
+
+function redibujarFicha() {
+  const y = window.scrollY;
+  $("#vista").innerHTML = vistaProducto(ficha.id);
+  window.scrollTo(0, y);
+}
+
+/* ---------- Capas: carrito y menú ---------- */
+let ultimoFoco = null;
+function abrirCarrito() { ultimoFoco = document.activeElement; $("#capas").innerHTML = panelCarrito(); document.body.style.overflow = "hidden"; const b = $(".panel .icono-btn"); if (b) b.focus(); }
+function cerrarCapas() { $("#capas").innerHTML = ""; document.body.style.overflow = ""; if (ultimoFoco) ultimoFoco.focus(); }
+function abrirMenu() {
+  ultimoFoco = document.activeElement;
+  $("#capas").innerHTML = `<div class="menu-movil" role="dialog" aria-modal="true" aria-label="Menú">
+    <div class="envoltura" style="display:flex;justify-content:space-between;align-items:center"><img src="logos/monograma-chocolate.svg" alt="Casa Comporta" style="height:44px;width:auto"><button class="icono-btn" data-accion="cerrar-capas" aria-label="Cerrar menú" style="margin-right:-12px">${ICONO.cerrar}</button></div>
+    <nav class="envoltura" aria-label="Menú"><a href="#inicio" data-accion="cerrar-capas">Inicio</a><a href="#coleccion" data-accion="cerrar-capas">Colección</a>${PRODUCTOS.map((p) => `<a href="#bolso-${p.id}" data-accion="cerrar-capas" style="font-size:28px;padding-left:20px">${esc(p.nombre)}</a>`).join("")}<a href="#nosotros" data-accion="cerrar-capas">Nosotras</a><a href="#ayuda" data-accion="cerrar-capas">Ayuda</a></nav>
+  </div>`;
+  document.body.style.overflow = "hidden";
+  const b = $(".menu-movil .icono-btn"); if (b) b.focus();
+}
+
+/* ---------- Formulario ---------- */
+function prepararFormulario() {
+  const f = $("#form-pedido"); if (!f) return;
+  const envio = $("#campos-envio");
+  const sync = () => {
+    const retiro = f.entrega.value !== "Envío a domicilio";
+    envio.hidden = retiro;
+    $("#campo-dedicatoria").hidden = !f.regalo.checked;
+    $("#resumen-totales").innerHTML = bloqueTotales(retiro);
+  };
+  f.addEventListener("change", sync); sync();
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f).entries());
+    const faltan = [];
+    if (!d.nombre.trim()) faltan.push("tu nombre");
+    if (!d.tel.trim()) faltan.push("tu celular");
+    if (d.entrega === "Envío a domicilio" && (!d.dir.trim() || !d.ciudad.trim() || !d.prov || !d.cp.trim())) faltan.push("la dirección, ciudad, provincia y código postal");
+    if (faltan.length) { $("#error").textContent = "Nos falta " + faltan.join(", ") + "."; return; }
+    if (d.pago.startsWith("Efectivo") && d.entrega !== "Retiro" && ZONAS[d.prov] !== "capital") { $("#error").textContent = "El pago en efectivo es solo para retiros o entregas en mano en Córdoba Capital y alrededores. Para envíos por correo, elegí transferencia."; return; }
+    const t = totales();
+    const modo = d.entrega === "Retiro" ? "retiro" : ZONAS[d.prov] === "capital" ? "uber" : "correo";
+    const entregaTxt = { retiro: "Retiro en Intercountry o Villa Allende", uber: "Entrega a coordinar en Córdoba Capital y alrededores", correo: `Envío por correo a ${d.prov}` }[modo];
+    ultimoInfo = { modo, transferencia: d.pago === "Transferencia", total: t.completo ? t.total : null };
+    const lineas = carrito.map((i) => { const p = producto(i.id), c = p.colores[i.color]; return `• ${i.cant} × ${p.nombre} · ${c.nombre}${precioDe(p, i.color) != null ? " · " + pesos.format(precioDe(p, i.color) * i.cant) : ""}`; });
+    ultimoPedido = [
+      CONFIG.preventa.activa ? "Hola Casa Comporta, quiero hacer este pedido en preventa:" : "Hola Casa Comporta, quiero hacer este pedido:",
+      CONFIG.preventa.activa && CONFIG.preventa.entrega ? `(Entrega ${CONFIG.preventa.entrega})` : null,
+      "",
+      ...lineas,
+      "",
+      t.completo ? `Subtotal: ${pesos.format(t.total)}${CONFIG.descuentoTransferencia > 0 ? ` (${pesos.format(conDescuento(t.total))} con transferencia)` : ""}` : "Total: a confirmar",
+      modo !== "retiro" ? (() => { const c = costoEnvio(); return `Costo de envío: ${c === 0 ? "gratis" : typeof c === "number" ? pesos.format(c) + " (estimado)" : "a confirmar"}`; })() : null,
+      "",
+      `Entrega: ${entregaTxt}`,
+      `Nombre: ${d.nombre.trim()}`,
+      `Celular: ${d.tel.trim()}`,
+      d.mail.trim() ? `Email: ${d.mail.trim()}` : null,
+      modo !== "retiro" ? `Dirección: ${d.dir.trim()}, ${d.ciudad.trim()}${d.prov.trim() ? ", " + d.prov.trim() : ""} (CP ${d.cp.trim()})` : null,
+      `Pago: ${d.pago}`,
+      d.regalo ? "Es para regalar: sí, con tarjeta" : null,
+      d.regalo && d.dedicatoria.trim() ? `Dedicatoria: ${d.dedicatoria.trim()}` : null,
+      d.nota.trim() ? `Nota: ${d.nota.trim()}` : null
+    ].filter((x) => x !== null).join("\n");
+    medir({ ga: "generate_lead", meta: "Lead" }, { value: t.total, currency: "ARS" });
+    carrito = []; guardar();
+    // Abre WhatsApp directo con el pedido; si el navegador lo bloquea, queda el botón en la página siguiente
+    try { const w = window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(ultimoPedido)}`, "_blank"); if (w) w.opener = null; } catch (err) {}
+    irA("listo");
+  });
+}
+
+/* ---------- Eventos ---------- */
+document.addEventListener("click", (e) => {
+  const el = e.target.closest("[data-accion]"); if (!el) return;
+  const a = el.dataset.accion, i = Number(el.dataset.i);
+  if (a === "color") { ficha.color = i; ficha.foto = 0; ficha.aviso = ""; redibujarFicha(); }
+  else if (a === "foto") { ficha.foto = i; redibujarFicha(); }
+  else if (a === "video") { mostrarVideo(i); }
+  else if (a === "panel") { abrirPanel(i); }
+  else if (a === "cap") { irCap(i); }
+  else if (a === "pausa") { alternarPausa(); }
+  else if (a === "menos") { ficha.cant = Math.max(1, ficha.cant - 1); redibujarFicha(); }
+  else if (a === "mas") { ficha.cant += 1; redibujarFicha(); }
+  else if (a === "agregar") {
+    agregar(ficha.id, ficha.color, ficha.cant);
+    { const pa = producto(ficha.id); medir({ ga: "add_to_cart", meta: "AddToCart" }, { content_name: pa.nombre, value: (precioDe(pa, ficha.color) || 0) * ficha.cant, currency: "ARS" }); }
+    ficha.aviso = `Agregaste ${ficha.cant} ${ficha.cant === 1 ? "bolso" : "bolsos"} al carrito.`; ficha.cant = 1;
+    redibujarFicha(); abrirCarrito();
+  }
+  else if (a === "item-menos") { carrito[i].cant = Math.max(1, carrito[i].cant - 1); guardar(); $("#capas").innerHTML = panelCarrito(); }
+  else if (a === "item-mas") { carrito[i].cant += 1; guardar(); $("#capas").innerHTML = panelCarrito(); }
+  else if (a === "item-quitar") { carrito.splice(i, 1); guardar(); $("#capas").innerHTML = panelCarrito(); }
+  else if (a === "cerrar-carrito" || a === "cerrar-capas") { cerrarCapas(); }
+  else if (a === "copiar") {
+    const ok = () => { $("#copiado").textContent = "Pedido copiado. Pegalo en WhatsApp o Instagram."; };
+    navigator.clipboard.writeText(ultimoPedido).then(ok).catch(() => { const r = document.createRange(); r.selectNodeContents($("#texto-pedido")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $("#copiado").textContent = "Seleccioné el pedido: copialo con Ctrl+C o mantené apretado."; });
+  }
+});
+$("#abrir-carrito").addEventListener("click", abrirCarrito);
+$("#abrir-menu").addEventListener("click", abrirMenu);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#capas").innerHTML) cerrarCapas(); });
+/* ---------- Deslizar fotos en la ficha (celu) ---------- */
+let toqueFicha = null, ignorarClickFicha = false;
+document.addEventListener("touchstart", (e) => {
+  const caja = e.target.closest(".ficha-principal[data-visor]");
+  if (!caja || e.touches.length !== 1) { toqueFicha = null; return; }
+  toqueFicha = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+}, { passive: true });
+document.addEventListener("touchend", (e) => {
+  if (!toqueFicha) return;
+  const t = e.changedTouches[0], dx = t.clientX - toqueFicha.x, dy = t.clientY - toqueFicha.y;
+  toqueFicha = null;
+  if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+  const n = document.querySelectorAll(".ficha .miniatura").length;
+  if (n < 2) return;
+  ficha.foto = ((ficha.foto || 0) + (dx < 0 ? 1 : -1) + n) % n;
+  ignorarClickFicha = true; setTimeout(() => { ignorarClickFicha = false; }, 400);
+  redibujarFicha();
+}, { passive: true });
+document.addEventListener("click", (e) => {
+  if (ignorarClickFicha && e.target.closest(".ficha-principal")) { e.stopImmediatePropagation(); e.preventDefault(); }
+}, true);
+/* ---------- Visor de fotos con zoom ---------- */
+const visor = { el: null, fotos: [], i: 0, s: 1, x: 0, y: 0, punteros: new Map(), pinch: null, arrastre: null, movio: false, foco: null };
+function visorAplicar() {
+  const img = visor.el && visor.el.querySelector("img"); if (!img) return;
+  if (visor.s <= 1.01) { visor.s = 1; visor.x = 0; visor.y = 0; }
+  else {
+    const mx = img.offsetWidth * (visor.s - 1) / 2, my = img.offsetHeight * (visor.s - 1) / 2;
+    visor.x = Math.max(-mx, Math.min(mx, visor.x)); visor.y = Math.max(-my, Math.min(my, visor.y));
+  }
+  img.style.transform = `translate(${visor.x}px,${visor.y}px) scale(${visor.s})`;
+  visor.el.classList.toggle("con-zoom", visor.s > 1);
+}
+function visorZoomEn(px, py, nueva) {
+  const r = visor.el.getBoundingClientRect();
+  const cx = px - (r.left + r.width / 2), cy = py - (r.top + r.height / 2);
+  nueva = Math.max(1, Math.min(5, nueva));
+  const k = nueva / visor.s;
+  visor.x = cx - (cx - visor.x) * k; visor.y = cy - (cy - visor.y) * k; visor.s = nueva;
+  visorAplicar();
+}
+function sobreImg(x, y) { const r = visor.el.querySelector("img").getBoundingClientRect(); return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom; }
+function visorMostrar() {
+  const img = visor.el.querySelector("img");
+  img.src = visor.fotos[visor.i]; visor.s = 1; visor.x = 0; visor.y = 0; visorAplicar();
+  const n = visor.fotos.length;
+  visor.el.querySelector(".visor-pie").textContent = (n > 1 ? `${visor.i + 1} / ${n} · ` : "") + "Tocá dos veces o pellizcá para hacer zoom";
+}
+function abrirVisor(fotos, i) {
+  cerrarVisor();
+  visor.fotos = fotos; visor.i = Math.max(0, i); visor.foco = document.activeElement;
+  const v = document.createElement("div");
+  v.className = "visor"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Foto ampliada");
+  v.innerHTML = `<img alt="Foto ampliada del bolso" draggable="false"><button class="visor-btn visor-cerrar" type="button" aria-label="Cerrar">×</button>${fotos.length > 1 ? `<button class="visor-btn visor-ant" type="button" aria-label="Foto anterior">‹</button><button class="visor-btn visor-sig" type="button" aria-label="Foto siguiente">›</button>` : ""}<div class="visor-pie"></div>`;
+  document.body.appendChild(v); visor.el = v; document.documentElement.style.overflow = "hidden";
+  visorMostrar(); v.querySelector(".visor-cerrar").focus();
+  const img = v.querySelector("img");
+  v.addEventListener("click", (e) => {
+    if (e.target.closest(".visor-cerrar")) return cerrarVisor();
+    if (e.target.closest(".visor-ant")) { visor.i = (visor.i - 1 + visor.fotos.length) % visor.fotos.length; return visorMostrar(); }
+    if (e.target.closest(".visor-sig")) { visor.i = (visor.i + 1) % visor.fotos.length; return visorMostrar(); }
+    if (!visor.movio && visor.s === 1 && !sobreImg(e.clientX, e.clientY)) cerrarVisor();
+  });
+  v.addEventListener("dblclick", (e) => { if (!sobreImg(e.clientX, e.clientY)) return; e.preventDefault(); visor.s > 1 ? (visor.s = 1, visorAplicar()) : visorZoomEn(e.clientX, e.clientY, 2.5); });
+  v.addEventListener("wheel", (e) => { e.preventDefault(); visorZoomEn(e.clientX, e.clientY, visor.s * (e.deltaY < 0 ? 1.15 : 1 / 1.15)); }, { passive: false });
+  let ultimoToque = 0;
+  v.addEventListener("pointerdown", (e) => {
+    if (e.target.closest(".visor-btn")) return;
+    visor.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY }); v.setPointerCapture(e.pointerId); visor.movio = false;
+    if (visor.punteros.size === 2) {
+      const [a, b] = [...visor.punteros.values()];
+      visor.pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: visor.s }; visor.arrastre = null;
+    } else if (visor.punteros.size === 1) {
+      visor.arrastre = { x: e.clientX, y: e.clientY, ox: visor.x, oy: visor.y };
+      if (e.pointerType === "touch") {
+        const ahora = Date.now();
+        if (ahora - ultimoToque < 300 && sobreImg(e.clientX, e.clientY)) { visor.s > 1 ? (visor.s = 1, visorAplicar()) : visorZoomEn(e.clientX, e.clientY, 2.5); ultimoToque = 0; }
+        else ultimoToque = ahora;
+      }
+    }
+  });
+  v.addEventListener("pointermove", (e) => {
+    if (!visor.punteros.has(e.pointerId)) return;
+    visor.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (visor.pinch && visor.punteros.size >= 2) {
+      const [a, b] = [...visor.punteros.values()];
+      visorZoomEn((a.x + b.x) / 2, (a.y + b.y) / 2, visor.pinch.s * Math.hypot(a.x - b.x, a.y - b.y) / visor.pinch.d);
+      visor.movio = true;
+    } else if (visor.arrastre) {
+      const dx = e.clientX - visor.arrastre.x, dy = e.clientY - visor.arrastre.y;
+      if (Math.abs(dx) + Math.abs(dy) > 6) visor.movio = true;
+      if (visor.s > 1) { visor.x = visor.arrastre.ox + dx; visor.y = visor.arrastre.oy + dy; visorAplicar(); }
+    }
+  });
+  const soltar = (e) => {
+    if (!visor.punteros.has(e.pointerId)) return;
+    const arr = visor.arrastre;
+    visor.punteros.delete(e.pointerId);
+    if (visor.punteros.size < 2) visor.pinch = null;
+    if (visor.punteros.size === 0) {
+      if (arr && visor.s === 1 && visor.fotos.length > 1) {
+        const dx = e.clientX - arr.x;
+        if (Math.abs(dx) > 60) { visor.i = (visor.i + (dx < 0 ? 1 : -1) + visor.fotos.length) % visor.fotos.length; visorMostrar(); }
+      }
+      visor.arrastre = null;
+    } else if (visor.punteros.size === 1) {
+      const [p] = [...visor.punteros.values()]; visor.arrastre = { x: p.x, y: p.y, ox: visor.x, oy: visor.y };
+    }
+  };
+  v.addEventListener("pointerup", soltar); v.addEventListener("pointercancel", soltar);
+}
+function cerrarVisor() {
+  if (!visor.el) return;
+  visor.el.remove(); visor.el = null; visor.punteros.clear(); visor.pinch = null; visor.arrastre = null;
+  document.documentElement.style.overflow = "";
+  if (visor.foco && visor.foco.focus) visor.foco.focus();
+}
+document.addEventListener("click", (e) => {
+  const caja = e.target.closest("[data-visor]"); if (!caja) return;
+  const principal = caja.querySelector("img"); if (!principal) return;
+  const ficha_ = caja.closest(".ficha") || document;
+  let fotos = [...ficha_.querySelectorAll(".miniatura img")].map((im) => im.getAttribute("src"));
+  const actual_ = principal.getAttribute("src");
+  if (!fotos.length) fotos = [actual_];
+  abrirVisor(fotos, Math.max(0, fotos.indexOf(actual_)));
+});
+document.addEventListener("keydown", (e) => {
+  if (!visor.el) return;
+  if (e.key === "Escape") { e.stopImmediatePropagation(); cerrarVisor(); }
+  else if (e.key === "ArrowRight" && visor.fotos.length > 1) { visor.i = (visor.i + 1) % visor.fotos.length; visorMostrar(); }
+  else if (e.key === "ArrowLeft" && visor.fotos.length > 1) { visor.i = (visor.i - 1 + visor.fotos.length) % visor.fotos.length; visorMostrar(); }
+}, true);
+window.addEventListener("hashchange", cerrarVisor);
+window.addEventListener("popstate", cerrarVisor);
+let actual = (location.hash || "#inicio").slice(1) || "inicio";
+function irA(h) {
+  actual = h || "inicio";
+  try { if (location.hash !== "#" + actual) history.pushState(null, "", "#" + actual); } catch (e) {}
+  ruta();
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const h = a.getAttribute("href").slice(1);
+  if (!h) return;
+  e.preventDefault();
+  irA(h);
+});
+window.addEventListener("hashchange", () => { const h = location.hash.slice(1) || "inicio"; if (h !== actual) { actual = h; ruta(); } });
+window.addEventListener("popstate", () => { const h = location.hash.slice(1) || "inicio"; if (h !== actual) { actual = h; ruta(); } });
+
+/* ---------- Inicio ---------- */
+$("#anuncio").textContent = CONFIG.anuncio;
+$("#anio").textContent = new Date().getFullYear();
+$("#pie-contacto").insertAdjacentHTML("beforeend",
+  (CONFIG.instagram ? `<a href="https://instagram.com/${esc(CONFIG.instagram)}" target="_blank" rel="noopener">Instagram</a>` : `<a href="#ayuda">Instagram</a>`) +
+  (CONFIG.whatsapp ? `<a href="https://wa.me/${esc(CONFIG.whatsapp)}" target="_blank" rel="noopener">WhatsApp</a>` : `<a href="#ayuda">WhatsApp</a>`) +
+  (CONFIG.email ? `<span style="font-size:14px;letter-spacing:0;text-transform:none;font-weight:300;color:var(--cal);user-select:all">${esc(CONFIG.email)}</span>` : ""));
+guardar();
+cargarMedicion();
+ruta();
+</script>
+
+</body>
+</html>
